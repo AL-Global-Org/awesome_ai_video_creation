@@ -1,128 +1,128 @@
 repo,name,category,scope,baseline,license,license_status,stars,commits_30d,commits_90d,last_commit_at,maintenance_tier,score,as_of
-mrdoob/three.js,three.js,animation_infra,adjacent,False,MIT,verified,121362,307,946,2026-12-16T12:36:28Z,0,99.99,2026-12-16T13:38:48+00:00
-heygen-com/hyperframes,HyperFrames,code_motion,core,False,Apache-2.0,verified,107905,1909,4885,2026-12-16T12:26:31Z,0,99.99,2026-12-16T13:38:48+00:00
-godotengine/godot,Godot,animation_infra,adjacent,False,MIT,verified,122259,652,1963,2026-12-16T08:27:33Z,0,99.94,2026-12-16T13:38:48+00:00
-remotion-dev/remotion,Remotion,code_motion,restricted,False,Remotion License,source_available,79796,1901,7192,2026-12-16T13:30:39Z,0,99.21,2026-12-16T13:38:48+00:00
-FFmpeg/FFmpeg,FFmpeg,media_cli,adjacent,False,LGPL-2.1+；启用 GPL 组件后为 GPL-2.0+,custom,69613,1117,3446,2026-12-16T00:49:13Z,0,98.59,2026-12-16T13:38:48+00:00
-motiondivision/motion,Motion,animation_infra,adjacent,False,MIT,verified,36732,293,1487,2026-12-15T11:20:10Z,0,96.22,2026-12-16T13:38:48+00:00
-OpenMontageInc/OpenMontage,OpenMontage,agent_production,core,False,AGPL-3.0,verified,88905,22,270,2026-12-15T17:20:16Z,0,95.9,2026-12-16T13:38:48+00:00
-jub0t/Concat,Concat,workbenches,core,True,AGPL-3.0,verified,27676,366,1432,2026-12-16T01:48:44Z,0,95.4,2026-12-16T13:38:48+00:00
-blender/blender,Blender,animation_infra,adjacent,False,GPL-2.0-or-later,verified,23762,1118,3557,2026-12-16T11:31:19Z,0,94.98,2026-12-16T13:38:48+00:00
-BabylonJS/Babylon.js,Babylon.js,animation_infra,adjacent,False,Apache-2.0,verified,26683,190,429,2026-12-16T11:43:43Z,0,94.53,2026-12-16T13:38:48+00:00
-nexu-io/openmotion,OpenMotion,agent_production,core,False,Apache-2.0,verified,20040,509,944,2026-12-16T09:24:45Z,0,94.37,2026-12-16T13:38:48+00:00
-yt-dlp/yt-dlp,yt-dlp,media_cli,core,False,Unlicense,verified,215960,115,157,2026-12-14T23:53:01Z,0,93.07,2026-12-16T13:38:48+00:00
-kajisho5/ffmpeg-skill,FFmpeg Skill,skills_mcp,core,False,MIT,verified,17126,558,878,2026-12-12T12:51:21Z,0,92.77,2026-12-16T13:38:48+00:00
-storytold/effectcraft,EffectCraft,workbenches,core,False,MIT OR Apache-2.0,verified,9894,1388,6601,2026-12-15T12:36:57Z,0,91.68,2026-12-16T13:38:48+00:00
-JuneYaooo/rea-video,Rea Video,agent_production,adjacent,True,Apache-2.0,verified,19536,157,297,2026-12-16T04:57:29Z,0,91.3,2026-12-16T13:38:48+00:00
-Forget-C/Jellyfish,Jellyfish,workbenches,core,False,Apache-2.0,verified,7691,970,2362,2026-12-15T04:27:59Z,0,90.71,2026-12-16T13:38:48+00:00
-openfilm/openfilm,OpenFilm,agent_production,core,False,MIT,verified,10816,101,376,2026-12-16T12:51:49Z,0,90.66,2026-12-16T13:38:48+00:00
-shinyobjectz/raea,raea,code_motion,core,False,FSL-1.1-ALv2,source_available,6380,1241,2225,2026-12-16T07:35:36Z,0,90.37,2026-12-16T13:38:48+00:00
-hypit-ai/hypit,Hypit,agent_production,restricted,False,Hypit Open Source License（修改版 Apache-2.0）,source_available,33025,13,180,2026-12-09T08:33:58Z,0,88.49,2026-12-16T13:38:48+00:00
-AIEraDev/Clypra,Clypra,workbenches,core,True,MIT,verified,3419,304,1105,2026-12-15T17:01:57Z,0,88.03,2026-12-16T13:38:48+00:00
-digitalsamba/agent-video-toolkit,Agent Video Toolkit,skills_mcp,core,False,MIT,verified,3046,436,846,2026-12-16T12:55:44Z,0,87.86,2026-12-16T13:38:48+00:00
-robbietilton/Editroom,Editroom,workbenches,core,False,MIT（应用）+ 内置 FFmpeg LGPL-2.1+、Sparkle MIT,custom,2518,621,624,2026-12-13T00:40:38Z,0,86.25,2026-12-16T13:38:48+00:00
-0xsline/OpenChatCut,OpenChatCut,workbenches,core,True,AGPL-3.0,verified,3648,114,314,2026-12-16T12:19:52Z,0,85.87,2026-12-16T13:38:48+00:00
-HaD0Yun/CozyClay,CozyClay,workbenches,core,True,AGPL-3.0,verified,1896,161,2005,2026-12-14T08:18:02Z,0,85.61,2026-12-16T13:38:48+00:00
-Downvid/downvid,Downvid,media_cli,core,True,MIT,verified,2070,92,416,2026-12-16T13:00:49Z,0,85.49,2026-12-16T13:38:48+00:00
-konvajs/konva,Konva,animation_infra,adjacent,False,MIT,verified,15282,41,154,2026-12-09T16:57:39Z,0,85.03,2026-12-16T13:38:48+00:00
-librosa/librosa,librosa,animation_infra,adjacent,False,ISC,verified,10146,38,152,2026-12-14T15:19:06Z,0,84.84,2026-12-16T13:38:48+00:00
-Vincentwei1021/video-shotcraft,Video Shotcraft,skills_mcp,core,True,Apache-2.0,verified,27384,50,77,2026-12-14T07:24:27Z,0,84.41,2026-12-16T13:38:48+00:00
-lemomo-ai/lemo-opuscar,Lemo Opuscar,code_motion,restricted,False,MIT 代码 + CC BY-NC 文档（附加许可）,custom,30214,10,151,2026-11-26T09:48:04Z,0,84.11,2026-12-16T13:38:48+00:00
-ThinkFlowLab/OpenDirector,OpenDirector,workbenches,core,False,Apache-2.0,verified,927,311,601,2026-12-16T12:25:40Z,0,83.73,2026-12-16T13:38:48+00:00
-streamlink/streamlink,Streamlink,media_cli,core,False,BSD-2-Clause,verified,12047,14,105,2026-12-15T21:54:54Z,0,83.72,2026-12-16T13:38:48+00:00
-alexgreensh/anidoodle,anidoodle,code_motion,core,False,Apache-2.0,verified,3210,1,317,2026-12-07T17:40:31Z,0,83.16,2026-12-16T13:38:48+00:00
-chatfire-AI/huobao-drama,火宝短剧 Huobao Drama,workbenches,core,False,CC BY-NC-SA-4.0（禁止商用）,source_available,18479,26,63,2026-12-15T02:02:40Z,0,82.14,2026-12-16T13:38:48+00:00
-Leonxlnx/cinetic,cinetic,code_motion,core,False,MIT,verified,1910,104,1182,2026-11-29T15:55:47Z,0,81.97,2026-12-16T13:38:48+00:00
-vrgamegirl19/comfyui-vrgamedevgirl,VRGameDevGirl AI Video Builder,generation_models,restricted,True,VRGameDevGirl Community and Commercial License,source_available,976,17,606,2026-12-09T02:41:17Z,0,81.93,2026-12-16T13:38:48+00:00
-ManimCommunity/manim,Manim Community,code_motion,core,False,MIT,verified,44250,19,66,2026-11-30T10:10:34Z,0,81.73,2026-12-16T13:38:48+00:00
-Remocn/remocn,Remocn,skills_mcp,core,False,MIT,verified,2208,119,220,2026-12-14T07:47:44Z,0,81.53,2026-12-16T13:38:48+00:00
-WordPress/openverse,Openverse,media_cli,adjacent,False,MIT,verified,1207,115,249,2026-12-16T11:48:10Z,0,80.72,2026-12-16T13:38:48+00:00
-nexmoe/VidBee,VidBee,media_cli,core,False,MIT,verified,11339,19,61,2026-12-14T01:56:12Z,0,79.99,2026-12-16T13:38:48+00:00
-KyaniteLabs/kinocut,Kinocut,skills_mcp,core,False,Apache-2.0,verified,312,261,572,2026-12-12T21:20:29Z,0,78.96,2026-12-16T13:38:48+00:00
-givemotion/givemotion,GiveMotion,code_motion,core,False,MIT,verified,568,33,272,2026-12-16T13:15:00Z,0,78.62,2026-12-16T13:38:48+00:00
-jonobr1/two.js,Two.js,animation_infra,adjacent,False,MIT,verified,8994,20,57,2026-12-12T06:42:05Z,0,78.33,2026-12-16T13:38:48+00:00
-Augani/openreel-video,OpenReel Video,workbenches,core,True,MIT,verified,6800,57,63,2026-12-12T20:16:19Z,0,78.06,2026-12-16T13:38:48+00:00
-EL4CTEO/blender-skills,Blender Agent Skills,skills_mcp,core,False,MIT,verified,6487,31,44,2026-12-15T21:54:29Z,0,76.75,2026-12-16T13:38:48+00:00
-iamajmeena/neonclipping,NeonClipping,short_video,core,False,MIT,verified,3637,91,91,2026-12-06T05:57:48Z,0,76.24,2026-12-16T13:38:48+00:00
-shijue-aid/aid-studio,AID Studio,workbenches,core,False,MIT,verified,2074,54,87,2026-12-14T10:34:49Z,0,76.16,2026-12-16T13:38:48+00:00
-juliangarnier/anime,Anime.js,animation_infra,adjacent,False,MIT,verified,75945,6,7,2026-12-16T08:51:44Z,0,75.7,2026-12-16T13:38:48+00:00
-jtydhr88/ComfyReel,ComfyReel,workbenches,core,False,MIT,verified,261,257,257,2026-12-16T05:03:36Z,0,75.51,2026-12-16T13:38:48+00:00
-MakeMyClip/editor,MakeMyClip Editor,workbenches,core,False,MIT,verified,107,287,440,2026-12-15T19:12:35Z,0,75.34,2026-12-16T13:38:48+00:00
-alchaincyf/huashu-art-motion,huashu-art-motion,code_motion,core,False,MIT,verified,8793,9,35,2026-12-11T09:09:43Z,0,75.33,2026-12-16T13:38:48+00:00
-Vincentwei1021/mg-styles-15,15 Motion Design Styles,code_motion,core,False,MIT,verified,4921,25,41,2026-12-14T07:24:43Z,0,74.96,2026-12-16T13:38:48+00:00
-frankShan001/CutVoke,CutVoke,workbenches,core,False,MIT,verified,73,239,615,2026-12-16T08:50:39Z,0,74.9,2026-12-16T13:38:48+00:00
-remotion-dev/skills,Remotion Agent Skills,skills_mcp,core,False,许可待核验,unverified,9528,6,26,2026-12-14T14:18:01Z,0,74.85,2026-12-16T13:38:48+00:00
-lixiaoxiao9888-create/manju-laoli-skill,漫剧老李 Skill,skills_mcp,core,False,MIT,verified,3907,11,46,2026-12-14T12:55:53Z,0,74.85,2026-12-16T13:38:48+00:00
-kleZ799/clipmint,Clipmint,short_video,core,False,MIT,verified,85,158,445,2026-12-14T22:16:48Z,0,74.37,2026-12-16T13:38:48+00:00
-lipku/LiveTalking,LiveTalking,avatar,core,False,Apache-2.0,verified,11970,13,17,2026-12-14T09:05:02Z,0,73.3,2026-12-16T13:38:48+00:00
-LudwigKienle/ai-video-production-editor,AI Video Production Editor,workbenches,core,True,GPL-3.0,verified,219,71,190,2026-12-14T12:51:35Z,0,72.75,2026-12-16T13:38:48+00:00
-ChrisHKAI/ChrisHKAI-Video,ChrisHKAI Video,short_video,core,True,MIT,verified,177,57,214,2026-12-02T04:26:54Z,0,69.55,2026-12-16T13:38:48+00:00
-Hao0321/video-autopilot-kit,Video Autopilot Kit,agent_production,core,True,MIT,verified,2439,4,37,2026-12-02T06:50:53Z,0,68.91,2026-12-16T13:38:48+00:00
-m-bain/whisperX,WhisperX,animation_infra,adjacent,False,BSD-2-Clause,verified,26862,1,12,2026-11-21T12:32:21Z,0,68.8,2026-12-16T13:38:48+00:00
-HeyChengC/wallstreet-explainer,Wallstreet Explainer,skills_mcp,core,False,MIT（代码与文档）+ 样片第三方素材除外,custom,1565,8,21,2026-12-12T14:23:08Z,0,66.88,2026-12-16T13:38:48+00:00
-Melvynx/video-agent-skills,Video Agent Skills,skills_mcp,core,False,MIT,verified,318,13,39,2026-12-13T02:11:19Z,0,64.85,2026-12-16T13:38:48+00:00
-cclank/lanshu-create-ai-presenter-video,Lanshu AI Presenter Video,short_video,core,True,MIT,verified,3134,1,17,2026-11-26T23:54:34Z,0,64.36,2026-12-16T13:38:48+00:00
-patch-gg/pixelfx,pixelfx,skills_mcp,core,False,MIT（代码与特效）+ Patch Pixel 字体除外,custom,13022,0,10,2026-11-12T08:42:34Z,0,63.51,2026-12-16T13:38:48+00:00
-jeremyckahn/shifty,Shifty,animation_infra,adjacent,False,MIT,verified,1804,3,13,2026-12-07T03:58:05Z,0,63.43,2026-12-16T13:38:48+00:00
-frankxai/awesome-motion-design-agent-skills,Awesome Motion Design Agent Skills,skills_mcp,core,False,CC0-1.0,verified,356,17,31,2026-12-07T19:31:10Z,0,62.62,2026-12-16T13:38:48+00:00
-pmndrs/react-postprocessing,react-postprocessing,animation_infra,adjacent,False,MIT,verified,1971,0,45,2026-10-21T17:20:10Z,0,61.36,2026-12-16T13:38:48+00:00
-win4r/video-director,Video Director,agent_production,core,True,MIT,verified,610,2,21,2026-12-01T09:14:53Z,0,60.81,2026-12-16T13:38:48+00:00
-Theorvane/OpenScene,OpenScene,workbenches,core,False,MIT,verified,11,67,112,2026-12-14T07:10:26Z,0,59.63,2026-12-16T13:38:48+00:00
-rk0neki/OpenKatana,OpenKatana,workbenches,core,False,Apache-2.0,verified,105,0,126,2026-11-04T01:13:09Z,0,59.06,2026-12-16T13:38:48+00:00
-TMElyralab/MuseTalk,MuseTalk,avatar,core,False,MIT,verified,7250,2,2,2026-11-30T09:55:12Z,0,57.96,2026-12-16T13:38:48+00:00
-Alchemist0823/three.quarks,three.quarks,animation_infra,adjacent,False,MIT,verified,1488,8,8,2026-11-17T00:04:42Z,0,55.75,2026-12-16T13:38:48+00:00
-MemeCalculate/moyin-creator,魔因漫创 Moyin Creator,workbenches,core,False,AGPL-3.0 + 商业双重许可,custom,4929,1,1,2026-11-30T08:53:20Z,0,54.33,2026-12-16T13:38:48+00:00
-Lightricks/LTX-Video,LTX-Video,generation_models,core,False,Apache-2.0,verified,11718,0,2,2026-11-02T19:25:42Z,0,54.11,2026-12-16T13:38:48+00:00
-browser-use/video-use,Video Use,agent_production,core,False,MIT,verified,32417,0,2,2026-10-08T22:16:59Z,0,53.93,2026-12-16T13:38:48+00:00
-sasateguh/awesome-ai-video-for-creators,Awesome AI Video for Creators,research_resources,adjacent,False,CC0-1.0,verified,28,8,20,2026-12-14T17:58:31Z,0,53.34,2026-12-16T13:38:48+00:00
-Tencent-Hunyuan/HunyuanVideo,HunyuanVideo,generation_models,restricted,False,Tencent Hunyuan Community License,source_available,12911,0,3,2026-10-08T08:57:06Z,0,52.28,2026-12-16T13:38:48+00:00
-mromidev/claude-animated-shorts,Claude Animated Shorts,short_video,core,True,MIT,verified,7086,0,2,2026-11-01T05:56:54Z,0,52.1,2026-12-16T13:38:48+00:00
-eternityspring/reelbench-skills,ReelBench Skills,skills_mcp,core,True,Apache-2.0,verified,1288,0,5,2026-11-09T14:58:46Z,0,51.55,2026-12-16T13:38:48+00:00
-OpenSenseNova/SenseNova-6.8-Code2Video,SenseNova Code2Video,code_motion,core,True,待核验,unverified,864,1,3,2026-11-26T07:32:33Z,0,51.26,2026-12-16T13:38:48+00:00
-YeJe-cpu/SeeCut,SeeCut,workbenches,restricted,True,PolyForm Noncommercial-1.0.0,source_available,607,0,11,2026-10-30T09:46:33Z,0,51.06,2026-12-16T13:38:48+00:00
-Wan-Video/Wan2.2,Wan2.2,generation_models,core,False,Apache-2.0,verified,20050,0,2,2026-09-21T06:16:22Z,0,50.18,2026-12-16T13:38:48+00:00
-sirioberati/ai-filmmaking-camera-control-seedance-2-5,AI Filmmaking Camera Control (Seedance 2.5),skills_mcp,core,False,MIT（代码/提示词/笔记/pill 片段）+ Remotion 自有许可、Quaternius CC0、第三方素材除外,custom,758,0,5,2026-11-07T21:49:10Z,0,49.4,2026-12-16T13:38:48+00:00
-genmoai/mochi,Mochi,generation_models,core,False,Apache-2.0,verified,3774,0,2,2026-10-22T23:35:02Z,0,48.43,2026-12-16T13:38:48+00:00
-FernandoAbishai/ScriptCut,ScriptCut,workbenches,core,False,AGPL-3.0,verified,23,4,20,2026-11-27T06:27:43Z,0,48.36,2026-12-16T13:38:48+00:00
-franciscop/ola,Ola,animation_infra,adjacent,False,MIT,verified,2094,0,3,2026-10-24T18:23:28Z,0,48.28,2026-12-16T13:38:48+00:00
-yeates/Aurora,Aurora / AgentEdit-Bench,research_resources,research,False,MIT,verified,471,0,4,2026-11-13T23:48:40Z,0,47.86,2026-12-16T13:38:48+00:00
-andyhuo520/vibe-knowledge,Vibe Knowledge,short_video,core,True,MIT,verified,1200,0,3,2026-10-28T15:30:52Z,0,46.96,2026-12-16T13:38:48+00:00
-waooAI/waoowaoo,Waoowaoo,workbenches,restricted,False,Elastic License 2.0,source_available,15100,0,1,2026-09-21T10:39:25Z,0,46.94,2026-12-16T13:38:48+00:00
-Tencent/WeVisCut,WeVisCut,agent_production,core,False,Apache-2.0,verified,129,0,10,2026-10-30T01:56:37Z,0,45.16,2026-12-16T13:38:48+00:00
-Tejashmakwana/motionmaxxing,motionmaxxing,skills_mcp,core,False,Apache-2.0,verified,2269,0,2,2026-10-06T18:20:42Z,0,44.42,2026-12-16T13:38:48+00:00
-alisa0808/vox-director,Vox Director,short_video,core,False,MIT,verified,3630,0,1,2026-10-05T16:15:08Z,0,43.63,2026-12-16T13:38:48+00:00
-Aepzie/cutline,Cutline,workbenches,core,False,MIT,verified,1,0,109,2026-10-16T11:40:09Z,0,41.55,2026-12-16T13:38:48+00:00
-nutllwhy/hyperframes-motion-library,HyperFrames Motion Library,skills_mcp,core,True,MIT,verified,366,0,2,2026-10-28T16:07:22Z,0,41.22,2026-12-16T13:38:48+00:00
-social-media-skills/video-editing-skill,Video Editing Skill,skills_mcp,core,False,MIT,verified,58,0,3,2026-11-11T17:15:41Z,0,38.95,2026-12-16T13:38:48+00:00
-social-media-skills/video-to-shorts-skill,Video to Shorts Skill,short_video,core,False,MIT,verified,5,0,3,2026-11-11T17:15:47Z,0,31.0,2026-12-16T13:38:48+00:00
-devanasolver/awesome-video-editing,Awesome Video Editing,research_resources,adjacent,False,CC0-1.0,verified,7,0,2,2026-10-17T18:59:11Z,0,26.28,2026-12-16T13:38:48+00:00
-thoxakihiko/awesome-ai-video,Awesome AI Video,research_resources,adjacent,False,CC0-1.0,verified,3,0,3,2026-09-27T17:55:55Z,0,22.92,2026-12-16T13:38:48+00:00
-3b1b/manim,Manim,code_motion,adjacent,False,MIT,verified,97812,0,0,2026-09-09T16:23:48Z,1,48.35,2026-12-16T13:38:48+00:00
-ATH-MaaS/Pixelle-Video,Pixelle-Video,short_video,core,False,Apache-2.0,verified,30940,0,0,2026-06-14T12:40:58Z,1,39.12,2026-12-16T13:38:48+00:00
-imputnet/cobalt,cobalt,media_cli,core,False,AGPL-3.0（api 与其余部分）+ CC-BY-NC-SA-4.0（web）,custom,47996,0,0,2026-04-06T11:59:51Z,1,38.94,2026-12-16T13:38:48+00:00
-motion-canvas/motion-canvas,Motion Canvas,code_motion,adjacent,False,MIT,verified,21190,0,0,2026-07-02T20:01:32Z,1,38.53,2026-12-16T13:38:48+00:00
-hpcaitech/Open-Sora,Open-Sora,generation_models,core,False,Apache-2.0,verified,29984,0,0,2026-04-09T01:52:40Z,1,37.34,2026-12-16T13:38:48+00:00
-KlingAIResearch/LivePortrait,LivePortrait,avatar,core,False,MIT,verified,19777,0,0,2026-06-01T17:24:54Z,1,37.14,2026-12-16T13:38:48+00:00
-iawia002/lux,Lux,media_cli,core,False,MIT,verified,31874,0,0,2025-12-29T05:52:01Z,1,36.53,2026-12-16T13:38:48+00:00
-greensock/gsap-skills,GSAP Skills,skills_mcp,core,False,MIT,verified,20023,0,0,2026-04-21T23:47:02Z,1,36.18,2026-12-16T13:38:48+00:00
-NarratorAI-Studio/narrator-ai-cli-skill,Narrator AI CLI Skill,skills_mcp,core,True,MIT,verified,3499,0,0,2026-07-05T14:10:20Z,1,32.4,2026-12-16T13:38:48+00:00
-bytedance/Bernini,Bernini,generation_models,research,False,Apache-2.0,verified,1385,0,0,2026-08-13T12:11:19Z,1,31.36,2026-12-16T13:38:48+00:00
-cocopon/tweakpane,Tweakpane,animation_infra,adjacent,False,MIT,verified,4877,0,0,2026-03-15T08:28:49Z,1,30.67,2026-12-16T13:38:48+00:00
-drawcall/Proton,Proton,animation_infra,adjacent,False,MIT,verified,2604,0,0,2026-03-06T08:19:02Z,1,28.38,2026-12-16T13:38:48+00:00
-Tencent-Hunyuan/HunyuanVideo-I2V,HunyuanVideo-I2V,generation_models,restricted,False,Tencent Hunyuan Community License,source_available,1860,0,0,2026-04-07T06:13:08Z,1,27.66,2026-12-16T13:38:48+00:00
-AlibabaResearch/cut-craft-bench,CutCraft Bench,research_resources,research,False,待核验,unverified,45,0,0,2026-09-14T07:22:26Z,1,22.17,2026-12-16T13:38:48+00:00
-Visko-Platform/VEFX-Bench,VEFX-Bench,research_resources,research,False,Apache-2.0,verified,168,0,0,2026-05-16T13:47:37Z,1,20.14,2026-12-16T13:38:48+00:00
-OpenClip-App/agent-skills,OpenClip Agent Skills,skills_mcp,core,False,MIT,verified,4,0,0,2026-08-07T10:44:21Z,1,11.42,2026-12-16T13:38:48+00:00
-AtlasCloudAI/atlas-explainer,Atlas Explainer,short_video,core,False,MIT,verified,3,0,0,2026-07-10T06:51:55Z,1,9.08,2026-12-16T13:38:48+00:00
-mfortne/mcp-video-editing,MCP Video Editing,skills_mcp,core,False,Apache-2.0,verified,2,0,0,2026-06-04T20:36:29Z,1,6.69,2026-12-16T13:38:48+00:00
-soimort/you-get,you-get,media_cli,core,False,MIT,verified,56835,0,0,2025-04-27T15:32:00Z,2,38.07,2026-12-16T13:38:48+00:00
-airbnb/lottie-web,Lottie Web,animation_infra,adjacent,False,MIT,verified,33053,0,0,2024-11-19T12:25:21Z,2,36.16,2026-12-16T13:38:48+00:00
-zai-org/CogVideo,CogVideo / CogVideoX,generation_models,core,False,Apache-2.0,verified,13385,0,0,2025-11-04T11:15:43Z,2,33.28,2026-12-16T13:38:48+00:00
-OpenTalker/SadTalker,SadTalker,avatar,core,False,Apache-2.0,verified,14251,0,0,2023-10-10T16:10:21Z,2,33.23,2026-12-16T13:38:48+00:00
-Rudrabha/Wav2Lip,Wav2Lip,avatar,restricted,False,个人/研究/非商业许可,source_available,13316,0,0,2025-06-22T02:41:20Z,2,33.06,2026-12-16T13:38:48+00:00
-CreateJS/TweenJS,TweenJS,animation_infra,adjacent,False,MIT,verified,3761,0,0,2021-03-27T15:49:43Z,2,28.6,2026-12-16T13:38:48+00:00
-lume/lume,LUME,animation_infra,adjacent,False,MIT,verified,1780,0,0,2025-10-14T00:54:01Z,2,26.22,2026-12-16T13:38:48+00:00
-mattdesl/gifenc,gifenc,animation_infra,adjacent,False,MIT,verified,570,0,0,2024-09-19T16:55:32Z,2,22.06,2026-12-16T13:38:48+00:00
-adobe-research/EditVerse,EditVerse,research_resources,restricted,False,Adobe Research License（部分文件）,source_available,141,0,0,2025-10-09T03:55:32Z,2,17.42,2026-12-16T13:38:48+00:00
-Video-Bench/Video-Bench,Video-Bench,research_resources,research,False,Apache-2.0,verified,82,0,0,2025-06-09T15:29:25Z,2,15.41,2026-12-16T13:38:48+00:00
-palmier-io/palmier-pro,Palmier Pro,historical_restricted,historical,True,GPL-3.0（至 v0.7.6 源码）/ 后续二进制专有,custom,14860,14,19,2026-12-15T08:32:11Z,3,74.91,2026-12-16T13:38:48+00:00
+mrdoob/three.js,three.js,animation_infra,adjacent,False,MIT,verified,121443,313,955,2026-12-17T08:42:46Z,0,100.0,2026-12-17T08:42:47+00:00
+heygen-com/hyperframes,HyperFrames,code_motion,core,False,Apache-2.0,verified,109198,1848,4892,2026-12-17T07:25:02Z,0,99.99,2026-12-17T08:42:47+00:00
+godotengine/godot,Godot,animation_infra,adjacent,False,MIT,verified,122309,666,1998,2026-12-17T03:35:54Z,0,99.94,2026-12-17T08:42:47+00:00
+remotion-dev/remotion,Remotion,code_motion,restricted,False,Remotion License,source_available,79944,2038,7307,2026-12-16T20:31:21Z,0,99.08,2026-12-17T08:42:47+00:00
+FFmpeg/FFmpeg,FFmpeg,media_cli,adjacent,False,LGPL-2.1+；启用 GPL 组件后为 GPL-2.0+,custom,69673,1112,3473,2026-12-17T06:22:06Z,0,98.72,2026-12-17T08:42:47+00:00
+OpenMontageInc/OpenMontage,OpenMontage,agent_production,core,False,AGPL-3.0,verified,89142,24,272,2026-12-16T17:25:28Z,0,96.01,2026-12-17T08:42:47+00:00
+motiondivision/motion,Motion,animation_infra,adjacent,False,MIT,verified,36807,291,1487,2026-12-15T11:20:10Z,0,96.01,2026-12-17T08:42:47+00:00
+jub0t/Concat,Concat,workbenches,core,True,AGPL-3.0,verified,28012,372,1428,2026-12-16T21:11:41Z,0,95.45,2026-12-17T08:42:47+00:00
+blender/blender,Blender,animation_infra,adjacent,False,GPL-2.0-or-later,verified,23815,1105,3548,2026-12-17T06:34:54Z,0,94.99,2026-12-17T08:42:47+00:00
+BabylonJS/Babylon.js,Babylon.js,animation_infra,adjacent,False,Apache-2.0,verified,26686,196,437,2026-12-17T08:05:25Z,0,94.65,2026-12-17T08:42:47+00:00
+nexu-io/openmotion,OpenMotion,agent_production,core,False,Apache-2.0,verified,20136,459,944,2026-12-16T09:24:45Z,0,94.16,2026-12-17T08:42:47+00:00
+kajisho5/ffmpeg-skill,FFmpeg Skill,skills_mcp,core,False,MIT,verified,17336,560,861,2026-12-17T08:17:53Z,0,93.91,2026-12-17T08:42:47+00:00
+yt-dlp/yt-dlp,yt-dlp,media_cli,core,False,Unlicense,verified,216138,108,157,2026-12-14T23:53:01Z,0,92.85,2026-12-17T08:42:47+00:00
+storytold/effectcraft,EffectCraft,workbenches,core,False,MIT OR Apache-2.0,verified,9915,1450,6731,2026-12-17T01:43:14Z,0,91.89,2026-12-17T08:42:47+00:00
+JuneYaooo/rea-video,Rea Video,agent_production,adjacent,True,Apache-2.0,verified,19721,159,300,2026-12-17T07:23:24Z,0,91.48,2026-12-17T08:42:47+00:00
+openfilm/openfilm,OpenFilm,agent_production,core,False,MIT,verified,10849,102,377,2026-12-16T17:28:12Z,0,90.52,2026-12-17T08:42:47+00:00
+Forget-C/Jellyfish,Jellyfish,workbenches,core,False,Apache-2.0,verified,7694,958,2362,2026-12-15T04:27:59Z,0,90.49,2026-12-17T08:42:47+00:00
+shinyobjectz/raea,raea,code_motion,core,False,FSL-1.1-ALv2,source_available,6396,1204,2234,2026-12-17T04:57:29Z,0,90.4,2026-12-17T08:42:47+00:00
+AIEraDev/Clypra,Clypra,workbenches,core,True,MIT,verified,3420,303,1097,2026-12-16T22:45:58Z,0,88.16,2026-12-17T08:42:47+00:00
+digitalsamba/agent-video-toolkit,Agent Video Toolkit,skills_mcp,core,False,MIT,verified,3050,456,870,2026-12-17T00:29:15Z,0,87.78,2026-12-17T08:42:47+00:00
+hypit-ai/hypit,Hypit,agent_production,restricted,False,Hypit Open Source License（修改版 Apache-2.0）,source_available,33106,13,163,2026-12-09T08:33:58Z,0,87.74,2026-12-17T08:42:47+00:00
+robbietilton/Editroom,Editroom,workbenches,core,False,MIT（应用）+ 内置 FFmpeg LGPL-2.1+、Sparkle MIT,custom,2732,611,627,2026-12-17T03:26:42Z,0,87.43,2026-12-17T08:42:47+00:00
+Leonxlnx/cinetic,cinetic,code_motion,core,False,MIT,verified,2503,129,1207,2026-12-16T09:24:39Z,0,86.92,2026-12-17T08:42:47+00:00
+0xsline/OpenChatCut,OpenChatCut,workbenches,core,True,AGPL-3.0,verified,3656,114,313,2026-12-16T12:19:52Z,0,85.64,2026-12-17T08:42:47+00:00
+Downvid/downvid,Downvid,media_cli,core,True,MIT,verified,2072,92,416,2026-12-16T13:00:49Z,0,85.27,2026-12-17T08:42:47+00:00
+HaD0Yun/CozyClay,CozyClay,workbenches,core,True,AGPL-3.0,verified,1732,161,1987,2026-12-14T08:18:02Z,0,85.09,2026-12-17T08:42:47+00:00
+konvajs/konva,Konva,animation_infra,adjacent,False,MIT,verified,15319,39,154,2026-12-09T16:57:39Z,0,84.84,2026-12-17T08:42:47+00:00
+librosa/librosa,librosa,animation_infra,adjacent,False,ISC,verified,10169,38,147,2026-12-14T15:19:06Z,0,84.45,2026-12-17T08:42:47+00:00
+Vincentwei1021/video-shotcraft,Video Shotcraft,skills_mcp,core,True,Apache-2.0,verified,27557,50,77,2026-12-14T07:24:27Z,0,84.22,2026-12-17T08:42:47+00:00
+lemomo-ai/lemo-opuscar,Lemo Opuscar,code_motion,restricted,False,MIT 代码 + CC BY-NC 文档（附加许可）,custom,30425,5,151,2026-11-26T09:48:04Z,0,83.96,2026-12-17T08:42:47+00:00
+ThinkFlowLab/OpenDirector,OpenDirector,workbenches,core,False,Apache-2.0,verified,949,312,606,2026-12-17T08:23:59Z,0,83.82,2026-12-17T08:42:47+00:00
+streamlink/streamlink,Streamlink,media_cli,core,False,BSD-2-Clause,verified,12048,14,105,2026-12-15T21:54:54Z,0,83.5,2026-12-17T08:42:47+00:00
+alexgreensh/anidoodle,anidoodle,code_motion,core,False,Apache-2.0,verified,3237,1,317,2026-12-07T17:40:31Z,0,82.99,2026-12-17T08:42:47+00:00
+chatfire-AI/huobao-drama,火宝短剧 Huobao Drama,workbenches,core,False,CC BY-NC-SA-4.0（禁止商用）,source_available,18491,28,61,2026-12-16T17:57:15Z,0,82.2,2026-12-17T08:42:47+00:00
+vrgamegirl19/comfyui-vrgamedevgirl,VRGameDevGirl AI Video Builder,generation_models,restricted,True,VRGameDevGirl Community and Commercial License,source_available,976,14,606,2026-12-09T02:41:17Z,0,81.73,2026-12-17T08:42:47+00:00
+ManimCommunity/manim,Manim Community,code_motion,core,False,MIT,verified,44312,19,66,2026-11-30T10:10:34Z,0,81.56,2026-12-17T08:42:47+00:00
+Remocn/remocn,Remocn,skills_mcp,core,False,MIT,verified,2215,118,220,2026-12-14T07:47:44Z,0,81.33,2026-12-17T08:42:47+00:00
+WordPress/openverse,Openverse,media_cli,adjacent,False,MIT,verified,1219,86,252,2026-12-17T04:53:00Z,0,80.8,2026-12-17T08:42:47+00:00
+nexmoe/VidBee,VidBee,media_cli,core,False,MIT,verified,11344,19,61,2026-12-14T01:56:12Z,0,79.78,2026-12-17T08:42:47+00:00
+KyaniteLabs/kinocut,Kinocut,skills_mcp,core,False,Apache-2.0,verified,314,261,567,2026-12-12T21:20:29Z,0,78.77,2026-12-17T08:42:47+00:00
+givemotion/givemotion,GiveMotion,code_motion,core,False,MIT,verified,571,33,272,2026-12-16T13:15:00Z,0,78.42,2026-12-17T08:42:47+00:00
+jonobr1/two.js,Two.js,animation_infra,adjacent,False,MIT,verified,9021,17,57,2026-12-12T06:42:05Z,0,78.13,2026-12-17T08:42:47+00:00
+Augani/openreel-video,OpenReel Video,workbenches,core,True,MIT,verified,6808,57,63,2026-12-12T20:16:19Z,0,77.86,2026-12-17T08:42:47+00:00
+EL4CTEO/blender-skills,Blender Agent Skills,skills_mcp,core,False,MIT,verified,6588,37,50,2026-12-16T15:04:10Z,0,77.48,2026-12-17T08:42:47+00:00
+shijue-aid/aid-studio,AID Studio,workbenches,core,False,MIT,verified,2086,53,85,2026-12-16T15:24:10Z,0,76.43,2026-12-17T08:42:47+00:00
+iamajmeena/neonclipping,NeonClipping,short_video,core,False,MIT,verified,3652,91,91,2026-12-06T05:57:48Z,0,76.05,2026-12-17T08:42:47+00:00
+MakeMyClip/editor,MakeMyClip Editor,workbenches,core,False,MIT,verified,112,310,463,2026-12-17T00:22:10Z,0,75.9,2026-12-17T08:42:47+00:00
+jtydhr88/ComfyReel,ComfyReel,workbenches,core,False,MIT,verified,262,269,269,2026-12-16T19:45:27Z,0,75.73,2026-12-17T08:42:47+00:00
+juliangarnier/anime,Anime.js,animation_infra,adjacent,False,MIT,verified,75992,6,7,2026-12-16T08:51:44Z,0,75.48,2026-12-17T08:42:47+00:00
+alchaincyf/huashu-art-motion,huashu-art-motion,code_motion,core,False,MIT,verified,8830,9,35,2026-12-11T09:09:43Z,0,75.14,2026-12-17T08:42:47+00:00
+frankShan001/CutVoke,CutVoke,workbenches,core,False,MIT,verified,75,222,615,2026-12-16T08:50:39Z,0,74.77,2026-12-17T08:42:47+00:00
+Vincentwei1021/mg-styles-15,15 Motion Design Styles,code_motion,core,False,MIT,verified,4943,25,41,2026-12-14T07:24:43Z,0,74.76,2026-12-17T08:42:47+00:00
+lixiaoxiao9888-create/manju-laoli-skill,漫剧老李 Skill,skills_mcp,core,False,MIT,verified,3923,11,45,2026-12-14T12:55:53Z,0,74.53,2026-12-17T08:42:47+00:00
+remotion-dev/skills,Remotion Agent Skills,skills_mcp,core,False,许可待核验,unverified,9591,6,25,2026-12-14T14:18:01Z,0,74.44,2026-12-17T08:42:47+00:00
+kleZ799/clipmint,Clipmint,short_video,core,False,MIT,verified,86,148,436,2026-12-14T22:16:48Z,0,74.08,2026-12-17T08:42:47+00:00
+lipku/LiveTalking,LiveTalking,avatar,core,False,Apache-2.0,verified,12001,13,17,2026-12-14T09:05:02Z,0,73.09,2026-12-17T08:42:47+00:00
+LudwigKienle/ai-video-production-editor,AI Video Production Editor,workbenches,core,True,GPL-3.0,verified,220,71,190,2026-12-14T12:51:35Z,0,72.55,2026-12-17T08:42:47+00:00
+ChrisHKAI/ChrisHKAI-Video,ChrisHKAI Video,short_video,core,True,MIT,verified,177,48,214,2026-12-02T04:26:54Z,0,69.36,2026-12-17T08:42:47+00:00
+rk0neki/OpenKatana,OpenKatana,workbenches,core,False,Apache-2.0,verified,105,10,136,2026-12-17T05:12:03Z,0,68.86,2026-12-17T08:42:47+00:00
+Hao0321/video-autopilot-kit,Video Autopilot Kit,agent_production,core,True,MIT,verified,2440,4,37,2026-12-02T06:50:53Z,0,68.72,2026-12-17T08:42:47+00:00
+m-bain/whisperX,WhisperX,animation_infra,adjacent,False,BSD-2-Clause,verified,26891,1,12,2026-11-21T12:32:21Z,0,68.64,2026-12-17T08:42:47+00:00
+HeyChengC/wallstreet-explainer,Wallstreet Explainer,skills_mcp,core,False,MIT（代码与文档）+ 样片第三方素材除外,custom,1570,8,21,2026-12-12T14:23:08Z,0,66.68,2026-12-17T08:42:47+00:00
+TMElyralab/MuseTalk,MuseTalk,avatar,core,False,MIT,verified,7254,4,4,2026-12-17T04:11:30Z,0,64.89,2026-12-17T08:42:47+00:00
+Melvynx/video-agent-skills,Video Agent Skills,skills_mcp,core,False,MIT,verified,320,13,39,2026-12-13T02:11:19Z,0,64.66,2026-12-17T08:42:47+00:00
+cclank/lanshu-create-ai-presenter-video,Lanshu AI Presenter Video,short_video,core,True,MIT,verified,3135,1,17,2026-11-26T23:54:34Z,0,64.18,2026-12-17T08:42:47+00:00
+patch-gg/pixelfx,pixelfx,skills_mcp,core,False,MIT（代码与特效）+ Patch Pixel 字体除外,custom,13094,0,10,2026-11-12T08:42:34Z,0,63.38,2026-12-17T08:42:47+00:00
+jeremyckahn/shifty,Shifty,animation_infra,adjacent,False,MIT,verified,1825,3,13,2026-12-07T03:58:05Z,0,63.27,2026-12-17T08:42:47+00:00
+frankxai/awesome-motion-design-agent-skills,Awesome Motion Design Agent Skills,skills_mcp,core,False,CC0-1.0,verified,358,17,31,2026-12-07T19:31:10Z,0,62.44,2026-12-17T08:42:47+00:00
+pmndrs/react-postprocessing,react-postprocessing,animation_infra,adjacent,False,MIT,verified,1973,0,45,2026-10-21T17:20:10Z,0,61.24,2026-12-17T08:42:47+00:00
+win4r/video-director,Video Director,agent_production,core,True,MIT,verified,610,2,21,2026-12-01T09:14:53Z,0,60.62,2026-12-17T08:42:47+00:00
+Theorvane/OpenScene,OpenScene,workbenches,core,False,MIT,verified,11,67,112,2026-12-14T07:10:26Z,0,59.41,2026-12-17T08:42:47+00:00
+Alchemist0823/three.quarks,three.quarks,animation_infra,adjacent,False,MIT,verified,1490,0,8,2026-11-17T00:04:42Z,0,55.6,2026-12-17T08:42:47+00:00
+MemeCalculate/moyin-creator,魔因漫创 Moyin Creator,workbenches,core,False,AGPL-3.0 + 商业双重许可,custom,4931,1,1,2026-11-30T08:53:20Z,0,54.15,2026-12-17T08:42:47+00:00
+Lightricks/LTX-Video,LTX-Video,generation_models,core,False,Apache-2.0,verified,11742,0,2,2026-11-02T19:25:42Z,0,53.98,2026-12-17T08:42:47+00:00
+browser-use/video-use,Video Use,agent_production,core,False,MIT,verified,32458,0,2,2026-10-08T22:16:59Z,0,53.83,2026-12-17T08:42:47+00:00
+sasateguh/awesome-ai-video-for-creators,Awesome AI Video for Creators,research_resources,adjacent,False,CC0-1.0,verified,29,8,20,2026-12-14T17:58:31Z,0,53.24,2026-12-17T08:42:47+00:00
+Tencent-Hunyuan/HunyuanVideo,HunyuanVideo,generation_models,restricted,False,Tencent Hunyuan Community License,source_available,12926,0,3,2026-10-08T08:57:06Z,0,52.18,2026-12-17T08:42:47+00:00
+mromidev/claude-animated-shorts,Claude Animated Shorts,short_video,core,True,MIT,verified,7132,0,2,2026-11-01T05:56:54Z,0,51.99,2026-12-17T08:42:47+00:00
+eternityspring/reelbench-skills,ReelBench Skills,skills_mcp,core,True,Apache-2.0,verified,1289,0,5,2026-11-09T14:58:46Z,0,51.41,2026-12-17T08:42:47+00:00
+OpenSenseNova/SenseNova-6.8-Code2Video,SenseNova Code2Video,code_motion,core,True,待核验,unverified,865,1,3,2026-11-26T07:32:33Z,0,51.09,2026-12-17T08:42:47+00:00
+YeJe-cpu/SeeCut,SeeCut,workbenches,restricted,True,PolyForm Noncommercial-1.0.0,source_available,610,0,11,2026-10-30T09:46:33Z,0,50.95,2026-12-17T08:42:47+00:00
+Wan-Video/Wan2.2,Wan2.2,generation_models,core,False,Apache-2.0,verified,20121,0,2,2026-09-21T06:16:22Z,0,50.11,2026-12-17T08:42:47+00:00
+sirioberati/ai-filmmaking-camera-control-seedance-2-5,AI Filmmaking Camera Control (Seedance 2.5),skills_mcp,core,False,MIT（代码/提示词/笔记/pill 片段）+ Remotion 自有许可、Quaternius CC0、第三方素材除外,custom,771,0,5,2026-11-07T21:49:10Z,0,49.32,2026-12-17T08:42:47+00:00
+genmoai/mochi,Mochi,generation_models,core,False,Apache-2.0,verified,3774,0,2,2026-10-22T23:35:02Z,0,48.31,2026-12-17T08:42:47+00:00
+franciscop/ola,Ola,animation_infra,adjacent,False,MIT,verified,2125,0,3,2026-10-24T18:23:28Z,0,48.21,2026-12-17T08:42:47+00:00
+FernandoAbishai/ScriptCut,ScriptCut,workbenches,core,False,AGPL-3.0,verified,23,4,20,2026-11-27T06:27:43Z,0,48.18,2026-12-17T08:42:47+00:00
+yeates/Aurora,Aurora / AgentEdit-Bench,research_resources,research,False,MIT,verified,471,0,4,2026-11-13T23:48:40Z,0,47.71,2026-12-17T08:42:47+00:00
+waooAI/waoowaoo,Waoowaoo,workbenches,restricted,False,Elastic License 2.0,source_available,15101,0,1,2026-09-21T10:39:25Z,0,46.85,2026-12-17T08:42:47+00:00
+andyhuo520/vibe-knowledge,Vibe Knowledge,short_video,core,True,MIT,verified,1205,0,3,2026-10-28T15:30:52Z,0,46.84,2026-12-17T08:42:47+00:00
+Tencent/WeVisCut,WeVisCut,agent_production,core,False,Apache-2.0,verified,129,0,10,2026-10-30T01:56:37Z,0,45.03,2026-12-17T08:42:47+00:00
+Tejashmakwana/motionmaxxing,motionmaxxing,skills_mcp,core,False,Apache-2.0,verified,2282,0,2,2026-10-06T18:20:42Z,0,44.34,2026-12-17T08:42:47+00:00
+alisa0808/vox-director,Vox Director,short_video,core,False,MIT,verified,3641,0,1,2026-10-05T16:15:08Z,0,43.54,2026-12-17T08:42:47+00:00
+Aepzie/cutline,Cutline,workbenches,core,False,MIT,verified,1,0,109,2026-10-16T11:40:09Z,0,41.44,2026-12-17T08:42:47+00:00
+nutllwhy/hyperframes-motion-library,HyperFrames Motion Library,skills_mcp,core,True,MIT,verified,366,0,2,2026-10-28T16:07:22Z,0,41.1,2026-12-17T08:42:47+00:00
+social-media-skills/video-editing-skill,Video Editing Skill,skills_mcp,core,False,MIT,verified,60,0,3,2026-11-11T17:15:41Z,0,38.91,2026-12-17T08:42:47+00:00
+social-media-skills/video-to-shorts-skill,Video to Shorts Skill,short_video,core,False,MIT,verified,5,0,3,2026-11-11T17:15:47Z,0,30.85,2026-12-17T08:42:47+00:00
+devanasolver/awesome-video-editing,Awesome Video Editing,research_resources,adjacent,False,CC0-1.0,verified,7,0,2,2026-10-17T18:59:11Z,0,26.16,2026-12-17T08:42:47+00:00
+thoxakihiko/awesome-ai-video,Awesome AI Video,research_resources,adjacent,False,CC0-1.0,verified,3,0,3,2026-09-27T17:55:55Z,0,22.83,2026-12-17T08:42:47+00:00
+3b1b/manim,Manim,code_motion,adjacent,False,MIT,verified,97845,0,0,2026-09-09T16:23:48Z,1,48.28,2026-12-17T08:42:47+00:00
+ATH-MaaS/Pixelle-Video,Pixelle-Video,short_video,core,False,Apache-2.0,verified,30956,0,0,2026-06-14T12:40:58Z,1,39.1,2026-12-17T08:42:47+00:00
+imputnet/cobalt,cobalt,media_cli,core,False,AGPL-3.0（api 与其余部分）+ CC-BY-NC-SA-4.0（web）,custom,48012,0,0,2026-04-06T11:59:51Z,1,38.92,2026-12-17T08:42:47+00:00
+motion-canvas/motion-canvas,Motion Canvas,code_motion,adjacent,False,MIT,verified,21263,0,0,2026-07-02T20:01:32Z,1,38.51,2026-12-17T08:42:47+00:00
+hpcaitech/Open-Sora,Open-Sora,generation_models,core,False,Apache-2.0,verified,29993,0,0,2026-04-09T01:52:40Z,1,37.33,2026-12-17T08:42:47+00:00
+KlingAIResearch/LivePortrait,LivePortrait,avatar,core,False,MIT,verified,19785,0,0,2026-06-01T17:24:54Z,1,37.12,2026-12-17T08:42:47+00:00
+iawia002/lux,Lux,media_cli,core,False,MIT,verified,31875,0,0,2025-12-29T05:52:01Z,1,36.52,2026-12-17T08:42:47+00:00
+greensock/gsap-skills,GSAP Skills,skills_mcp,core,False,MIT,verified,20053,0,0,2026-04-21T23:47:02Z,1,36.17,2026-12-17T08:42:47+00:00
+NarratorAI-Studio/narrator-ai-cli-skill,Narrator AI CLI Skill,skills_mcp,core,True,MIT,verified,3502,0,0,2026-07-05T14:10:20Z,1,32.36,2026-12-17T08:42:47+00:00
+bytedance/Bernini,Bernini,generation_models,research,False,Apache-2.0,verified,1385,0,0,2026-08-13T12:11:19Z,1,31.31,2026-12-17T08:42:47+00:00
+cocopon/tweakpane,Tweakpane,animation_infra,adjacent,False,MIT,verified,4878,0,0,2026-03-15T08:28:49Z,1,30.66,2026-12-17T08:42:47+00:00
+drawcall/Proton,Proton,animation_infra,adjacent,False,MIT,verified,2604,0,0,2026-03-06T08:19:02Z,1,28.37,2026-12-17T08:42:47+00:00
+Tencent-Hunyuan/HunyuanVideo-I2V,HunyuanVideo-I2V,generation_models,restricted,False,Tencent Hunyuan Community License,source_available,1860,0,0,2026-04-07T06:13:08Z,1,27.64,2026-12-17T08:42:47+00:00
+AlibabaResearch/cut-craft-bench,CutCraft Bench,research_resources,research,False,待核验,unverified,45,0,0,2026-09-14T07:22:26Z,1,22.09,2026-12-17T08:42:47+00:00
+Visko-Platform/VEFX-Bench,VEFX-Bench,research_resources,research,False,Apache-2.0,verified,168,0,0,2026-05-16T13:47:37Z,1,20.12,2026-12-17T08:42:47+00:00
+OpenClip-App/agent-skills,OpenClip Agent Skills,skills_mcp,core,False,MIT,verified,4,0,0,2026-08-07T10:44:21Z,1,11.36,2026-12-17T08:42:47+00:00
+AtlasCloudAI/atlas-explainer,Atlas Explainer,short_video,core,False,MIT,verified,3,0,0,2026-07-10T06:51:55Z,1,9.04,2026-12-17T08:42:47+00:00
+mfortne/mcp-video-editing,MCP Video Editing,skills_mcp,core,False,Apache-2.0,verified,2,0,0,2026-06-04T20:36:29Z,1,6.66,2026-12-17T08:42:47+00:00
+soimort/you-get,you-get,media_cli,core,False,MIT,verified,56833,0,0,2025-04-27T15:32:00Z,2,38.07,2026-12-17T08:42:47+00:00
+airbnb/lottie-web,Lottie Web,animation_infra,adjacent,False,MIT,verified,33092,0,0,2024-11-19T12:25:21Z,2,36.16,2026-12-17T08:42:47+00:00
+zai-org/CogVideo,CogVideo / CogVideoX,generation_models,core,False,Apache-2.0,verified,13395,0,0,2025-11-04T11:15:43Z,2,33.28,2026-12-17T08:42:47+00:00
+OpenTalker/SadTalker,SadTalker,avatar,core,False,Apache-2.0,verified,14252,0,0,2023-10-10T16:10:21Z,2,33.23,2026-12-17T08:42:47+00:00
+Rudrabha/Wav2Lip,Wav2Lip,avatar,restricted,False,个人/研究/非商业许可,source_available,13315,0,0,2025-06-22T02:41:20Z,2,33.05,2026-12-17T08:42:47+00:00
+CreateJS/TweenJS,TweenJS,animation_infra,adjacent,False,MIT,verified,3782,0,0,2021-03-27T15:49:43Z,2,28.62,2026-12-17T08:42:47+00:00
+lume/lume,LUME,animation_infra,adjacent,False,MIT,verified,1807,0,0,2025-10-14T00:54:01Z,2,26.27,2026-12-17T08:42:47+00:00
+mattdesl/gifenc,gifenc,animation_infra,adjacent,False,MIT,verified,595,0,0,2024-09-19T16:55:32Z,2,22.2,2026-12-17T08:42:47+00:00
+adobe-research/EditVerse,EditVerse,research_resources,restricted,False,Adobe Research License（部分文件）,source_available,141,0,0,2025-10-09T03:55:32Z,2,17.42,2026-12-17T08:42:47+00:00
+Video-Bench/Video-Bench,Video-Bench,research_resources,research,False,Apache-2.0,verified,82,0,0,2025-06-09T15:29:25Z,2,15.4,2026-12-17T08:42:47+00:00
+palmier-io/palmier-pro,Palmier Pro,historical_restricted,historical,True,GPL-3.0（至 v0.7.6 源码）/ 后续二进制专有,custom,14862,16,21,2026-12-17T01:43:47Z,3,75.7,2026-12-17T08:42:47+00:00
