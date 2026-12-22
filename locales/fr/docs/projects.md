@@ -9,7 +9,7 @@ Chaque positionnement provient du README officiel lu à un commit figé ; tous l
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Les modèles locaux doivent être téléchargés au premier usage ; l'IA intégrée et un workflow génératif complet ne relèvent pas du même périmètre.
-- État de maintenance : Commits sur les 90 derniers jours ; 282 commits sur 30 jours, 1321 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 271 commits sur 30 jours, 1316 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/jub0t/Concat/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/jub0t/Concat/blob/504a814ebe61d4f47bba4cd7949dc2580ecc405c/README.md#L6).
 
@@ -19,7 +19,7 @@ Un studio de motion design et de compositing open source écrit entièrement en 
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : L'auteur décrit le projet comme 'jeune, en évolution rapide et utilisable' ; vérifier les fonctions et la stabilité de la version utilisée ; il est présenté sous la marque ArtCraft et getartcraft.com, tandis que le dépôt GitHub conserve le nom effectcraft ; double licence MIT ou Apache-2.0, avec NOTICE, et licences propres pour les composants tiers.
-- État de maintenance : Commits sur les 90 derniers jours ; 2000 commits sur 30 jours, 7551 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 2188 commits sur 30 jours, 7846 commits sur 90 jours.
 - Licence : [MIT OR Apache-2.0](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/LICENSE-APACHE) ; Licence ouverte vérifiée. Le dépôt fournit LICENSE-MIT et LICENSE-APACHE, au choix, ainsi que NOTICE pour conserver les attributions tierces ; la détection SPDX de GitHub n'indique que Apache-2.0.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L18) · [Source2](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L23) · [Source3](https://github.com/storytold/effectcraft/blob/9dcb887121559bee7039f2fb4d050d7e6c103e47/README.md#L24).
 
@@ -29,7 +29,7 @@ Atelier de production de dramas courts IA couvrant découpage du script, plans, 
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : La réutilisation des assets aide à la cohérence sans garantir la qualité de génération ; les services de modèles, les coûts et les contraintes de déploiement restent à valider selon la configuration.
-- État de maintenance : Commits sur les 90 derniers jours ; 777 commits sur 30 jours, 2362 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 705 commits sur 30 jours, 2362 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/Forget-C/Jellyfish/blob/a9678194ddf2d9be3ccbe78d4287d87d5089e123/LICENSE) ; Licence ouverte vérifiée. LICENSE racine sous Apache-2.0 ; les modèles, les médias et les conditions des services tiers sont à part.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/Forget-C/Jellyfish/blob/a9678194ddf2d9be3ccbe78d4287d87d5089e123/README.md#L30).
 
@@ -39,7 +39,7 @@ Atelier de production de dramas courts IA couvrant découpage du script, plans, 
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Éditeur généraliste avant tout ; l'étendue des fonctions IA et la maturité mobile sont à vérifier version par version.
-- État de maintenance : Commits sur les 90 derniers jours ; 225 commits sur 30 jours, 1017 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 243 commits sur 30 jours, 1035 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/AIEraDev/Clypra/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/AIEraDev/Clypra/blob/aa6b9c619cf98f7a1dfab6446345ec5f5660b93c/README.md#L9).
 
@@ -49,7 +49,7 @@ Monteur vidéo natif en Swift pour macOS : 4K temps réel sans proxy, étalonnag
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Exige macOS 14 ou plus sur Apple silicon ; l'option Local de Magic demande en plus Apple Intelligence sous macOS 26, et les options Claude et ChatGPT supposent ces applications connectées à votre forfait. Les 7,5 Mo et le 4K « sans proxy ni buffer » sont les affirmations du README, sans installation ni mesure ici ; le chiffre de 23 Mo du post ne correspond ni au README ni au DMG de v1.0.11, qui pèse 12 238 527 octets. Claude et ChatGPT modifient le projet ouvert via MCP et les montages Magic sont annulables, mais le périmètre d'envoi de chaque mode reste à vérifier selon vos médias et vos exigences de confidentialité.
-- État de maintenance : Commits sur les 90 derniers jours ; 404 commits sur 30 jours, 656 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 409 commits sur 30 jours, 668 commits sur 90 jours.
 - Licence : [MIT (application) + FFmpeg inclus LGPL-2.1+, Sparkle MIT](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/LICENSE) ; Licence composite/conditionnelle. La LICENSE racine est MIT ; l'application embarque FFmpeg 9.1 sous LGPL-2.1+ (aucune partie GPL ou non libre, construit depuis les sources de ffmpeg.org par scripts/build-ffmpeg.sh et exécuté comme programme séparé uniquement pour re-empaqueter les formats que macOS ne lit pas), et Sparkle est MIT ; redistribuer oblige à fournir les sources de FFmpeg et ses options de configure, documentées dans Vendor/ffmpeg/README.md.
 - Vérification fonctionnelle : 2026-11-27 ; [Source1](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L5) · [Source2](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L7) · [Source3](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L50) · [Source4](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L59) · [Source5](https://github.com/robbietilton/Editroom/blob/6390ae7f3847d924126b2d4f7a964b9fee4e71a2/README.md#L87).
 
@@ -59,7 +59,7 @@ Monteur vidéo natif en Swift pour macOS : 4K temps réel sans proxy, étalonnag
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Les capacités respectives de l'agent intégré, de la version desktop et des coding agents externes doivent être vérifiées séparément.
-- État de maintenance : Commits sur les 90 derniers jours ; 146 commits sur 30 jours, 327 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 151 commits sur 30 jours, 332 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/0xsline/OpenChatCut/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/0xsline/OpenChatCut/blob/9242a95aea248ff3a8dab495514384e858320d47/README.md#L12).
 
@@ -69,7 +69,7 @@ Outil navigateur de construction de décors, placement des personnages, découpa
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : La sortie est surtout de la prévisualisation et des références de plans ; la qualité de la génération finale dépend du modèle vidéo externe.
-- État de maintenance : Commits sur les 90 derniers jours ; 161 commits sur 30 jours, 1945 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 159 commits sur 30 jours, 1936 commits sur 90 jours.
 - Licence : [AGPL-3.0](https://api.github.com/repos/HaD0Yun/CozyClay/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/HaD0Yun/CozyClay/blob/297dd2a8a077613b329962d68e2a9bb4355be091/README.md#L6).
 
@@ -79,7 +79,7 @@ Workflow de création vidéo agentique, de la conversation et du canvas à l'org
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Première version du projet ; stabilité de production complète et coûts de modèles restent à éprouver.
-- État de maintenance : Commits sur les 90 derniers jours ; 370 commits sur 30 jours, 686 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 391 commits sur 30 jours, 717 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/ThinkFlowLab/OpenDirector/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/ThinkFlowLab/OpenDirector/blob/39288dfdf4f816798e5479c53363258fceeb6e11/README.md#L18).
 
@@ -99,7 +99,7 @@ Plateforme web/desktop qui, d'une phrase ou d'un roman collé, réécrit le scri
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Capacités d'édition généralistes avant tout ; ne pas le considérer automatiquement comme un agent génératif.
-- État de maintenance : Commits sur les 90 derniers jours ; 51 commits sur 30 jours, 64 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 69 commits sur 30 jours, 82 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/Augani/openreel-video/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/Augani/openreel-video/blob/367d7e90b61b5181f9861b852bb8b9d7a7d2954a/README.md#L7).
 
@@ -123,25 +123,25 @@ Encapsule les capacités de montage de FFmpeg via une timeline dans le navigateu
 - Licence : [MIT](https://api.github.com/repos/MakeMyClip/editor/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/MakeMyClip/editor/blob/f6f05206c1d2234d74134da27d322caebb260e6d/README.md#L7).
 
-## [AID Studio](https://github.com/shijue-aid/aid-studio)
-
-Atelier auto-hébergeable de création de BD animées, dramas courts et productions audiovisuelles IA : chaîne du script au montage, canvas infini, table de réalisation et scène de prévisualisation 3D, plus une console d'administration pour les modèles, la facturation, les Agents/Skills et les nœuds de calcul.
-
-- Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
-- Périmètre d'application : Les appels de modèles, le stockage et le calcul peuvent être facturés à part, fournisseurs et facturation se liant dans la console d'administration. Le déploiement en production exige Linux 64 bits, avec un plancher de 2 cœurs CPU, 4 Go de RAM et 40 Go de disque quand le middleware tourne sur la même machine sans RocketMQ ; l'installateur unifié se télécharge depuis l'API AtomGit, et le développement local demande en plus JDK 17, Maven, Docker, MySQL et Redis. Les packs officiels d'assets d'exemple (images, audio, vidéos) sont livrés séparément par version et s'importent en stockage local ou OSS/COS. Les œuvres soumises à la galerie sont relues avant publication, et le dépôt est hébergé à la fois sur GitHub et AtomGit. Les droits du contenu généré, des scripts, personnages et médias restent à vérifier.
-- État de maintenance : Commits sur les 90 derniers jours ; 34 commits sur 30 jours, 81 commits sur 90 jours.
-- Licence : [MIT](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT, copyright détenu par Guangzi Xunxi (Hangzhou) Technology Co., Ltd., et NOTICE conserve les paternités tierces comme RuoYi-Vue ; les packs d'assets d'exemple officiels sont distribués séparément et les conditions des fournisseurs de modèles, du stockage et du calcul sont à part
-- Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L13) · [Source2](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L47) · [Source3](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L131) · [Source4](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L170) · [Source5](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L192).
-
 ## [CutVoke](https://github.com/frankShan001/CutVoke)
 
 Éditeur vidéo open source local-first multiplateforme avec serveur MCP intégré, permettant à des agents comme Claude Code, Codex ou Cursor de monter aux côtés des humains sur la même timeline multi-piste non destructive.
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Le package desktop embarque des composants tiers dont FFmpeg (GPLv3) ; les sous-titres peuvent utiliser faster-whisper en local, le modèle devant être téléchargé au premier usage ; les agents connectés sont majoritairement des services cloud — compte, coûts et politiques de données à part ; v0.3.6 est un aperçu gelé, désynchronisé de main, dont le README liste des problèmes connus (réutilisation de la fenêtre d'export, expiration de la préécoute, rognage des sous-titres verticaux longs) ; le package macOS est signé ad-hoc sans notarisation ; le projet a été créé en 2026-09 et reste peu mature.
-- État de maintenance : Commits sur les 90 derniers jours ; 221 commits sur 30 jours, 644 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 217 commits sur 30 jours, 645 commits sur 90 jours.
 - Licence : [MIT](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/LICENSE) ; Licence ouverte vérifiée. LICENSE racine du dépôt sous MIT ; le package desktop embarque des composants tiers sous leurs propres licences dont FFmpeg (GPLv3) ; les recettes d'effets communautaires, le modèle faster-whisper et les conditions des services IA connectés sont à part
 - Vérification fonctionnelle : 2026-11-25 ; [Source1](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/README.md#L28) · [Source2](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/README.md#L121) · [Source3](https://github.com/frankShan001/CutVoke/blob/a4920ad493c6317774141a9bccbd55eafe439b7c/README.md#L159).
+
+## [AID Studio](https://github.com/shijue-aid/aid-studio)
+
+Atelier auto-hébergeable de création de BD animées, dramas courts et productions audiovisuelles IA : chaîne du script au montage, canvas infini, table de réalisation et scène de prévisualisation 3D, plus une console d'administration pour les modèles, la facturation, les Agents/Skills et les nœuds de calcul.
+
+- Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
+- Périmètre d'application : Les appels de modèles, le stockage et le calcul peuvent être facturés à part, fournisseurs et facturation se liant dans la console d'administration. Le déploiement en production exige Linux 64 bits, avec un plancher de 2 cœurs CPU, 4 Go de RAM et 40 Go de disque quand le middleware tourne sur la même machine sans RocketMQ ; l'installateur unifié se télécharge depuis l'API AtomGit, et le développement local demande en plus JDK 17, Maven, Docker, MySQL et Redis. Les packs officiels d'assets d'exemple (images, audio, vidéos) sont livrés séparément par version et s'importent en stockage local ou OSS/COS. Les œuvres soumises à la galerie sont relues avant publication, et le dépôt est hébergé à la fois sur GitHub et AtomGit. Les droits du contenu généré, des scripts, personnages et médias restent à vérifier.
+- État de maintenance : Commits sur les 90 derniers jours ; 21 commits sur 30 jours, 75 commits sur 90 jours.
+- Licence : [MIT](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT, copyright détenu par Guangzi Xunxi (Hangzhou) Technology Co., Ltd., et NOTICE conserve les paternités tierces comme RuoYi-Vue ; les packs d'assets d'exemple officiels sont distribués séparément et les conditions des fournisseurs de modèles, du stockage et du calcul sont à part
+- Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L13) · [Source2](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L47) · [Source3](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L131) · [Source4](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L170) · [Source5](https://github.com/shijue-aid/aid-studio/blob/af612b82666a3ca4c1cac0257e1bde6a44991217/README.md#L192).
 
 ## [AI Video Production Editor](https://github.com/LudwigKienle/ai-video-production-editor)
 
@@ -149,7 +149,7 @@ Atelier local couvrant script, traitement de mise en scène, storyboard, génér
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : Le BYOK envoie quand même les requêtes aux services de modèles configurés ; certaines capacités managées/facturées supposent des projets externes.
-- État de maintenance : Commits sur les 90 derniers jours ; 65 commits sur 30 jours, 180 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 69 commits sur 30 jours, 178 commits sur 90 jours.
 - Licence : [GPL-3.0](https://api.github.com/repos/LudwigKienle/ai-video-production-editor/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/LudwigKienle/ai-video-production-editor/blob/a368af45b6cfd35e22bd3b5e101db198e1ac89a9/README.md#L4).
 
@@ -169,7 +169,7 @@ Moteur de montage vidéo piloté par agent : Studio, CLI, MCP et ComfyUI.
 
 - Catégorie : Éditeurs vidéo et ateliers de production ; Candidat principal.
 - Périmètre d'application : La branche par défaut est une branche de développement ; le mobile et les capacités de génération sont à valider contre l'implémentation courante.
-- État de maintenance : Commits sur les 90 derniers jours ; 49 commits sur 30 jours, 112 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 46 commits sur 30 jours, 110 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/Theorvane/OpenScene/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/Theorvane/OpenScene/blob/4bd3d3c4c15fb27dd0b521065643b3a2d516be08/README.md#L8).
 
@@ -239,7 +239,7 @@ Atelier de duplication de vidéos de référence et de motion design de marque p
 
 - Catégorie : Production vidéo agentique et automatisation ; Candidat principal.
 - Périmètre d'application : Les vidéos de référence, les personnes, la musique, la marque et les médias doivent être autorisés séparément ; la génération de médias dépend d'API/abonnements fournis, les modèles embarqués et les composants tiers suivant leurs propres LICENSE/NOTICE.
-- État de maintenance : Commits sur les 90 derniers jours ; 292 commits sur 30 jours, 948 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 273 commits sur 30 jours, 948 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/nexu-io/openmotion/blob/fcbaa2b0296167b0f14f47aa6c414f5bdd41316f/LICENSE) ; Licence ouverte vérifiée. LICENSE racine du dépôt sous Apache-2.0 standard ; les templates intégrés, les icônes de modèles et les composants vendor ont leurs propres LICENSE/NOTICE, à conserver et vérifier en cas de distribution ou de réutilisation
 - Vérification fonctionnelle : 2026-11-17 ; [Source1](https://github.com/nexu-io/openmotion/blob/fcbaa2b0296167b0f14f47aa6c414f5bdd41316f/README.md#L40) · [Source2](https://github.com/nexu-io/openmotion/blob/fcbaa2b0296167b0f14f47aa6c414f5bdd41316f/README.md#L308) · [Source3](https://github.com/nexu-io/openmotion/blob/fcbaa2b0296167b0f14f47aa6c414f5bdd41316f/README.md#L386).
 
@@ -249,7 +249,7 @@ Déconstruit en retour les parts tournées, IA et code d'une vidéo et produit u
 
 - Catégorie : Production vidéo agentique et automatisation ; Infrastructure adjacente.
 - Périmètre d'application : Fait surtout de l'analyse et de la planification de duplication ; ne se confond pas avec un montageur ou un générateur final.
-- État de maintenance : Commits sur les 90 derniers jours ; 130 commits sur 30 jours, 304 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 124 commits sur 30 jours, 311 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/JuneYaooo/rea-video/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/JuneYaooo/rea-video/blob/4111ad9adb4936d92f6d57657000b414fee9f01f/README.md#L8).
 
@@ -259,7 +259,7 @@ Permet aux coding agents de créer, inspecter, éditer et rendre des vidéos par
 
 - Catégorie : Production vidéo agentique et automatisation ; Candidat principal.
 - Périmètre d'application : Les plans par code diffèrent d'une timeline de médias réels ; les licences des banques de médias et de sons sont à vérifier asset par asset.
-- État de maintenance : Commits sur les 90 derniers jours ; 112 commits sur 30 jours, 401 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 122 commits sur 30 jours, 411 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/openfilm/openfilm/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/openfilm/openfilm/blob/f59cd4e0973feaf6917dcf3229b178b6baf9ad3f/README.md#L7).
 
@@ -269,7 +269,7 @@ Permet aux coding agents de dupliquer des vidéos de référence en workflows é
 
 - Catégorie : Production vidéo agentique et automatisation ; Licence restreinte.
 - Périmètre d'application : Dupliquer des vidéos populaires engage la vidéo source, les personnes, la musique, les médias et les droits de marque ; les modèles de génération et les API sont des services externes optionnels, coûts et flux de données dépendant du fournisseur.
-- État de maintenance : Commits sur les 90 derniers jours ; 13 commits sur 30 jours, 122 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 13 commits sur 30 jours, 115 commits sur 90 jours.
 - Licence : [Hypit Open Source License (Apache-2.0 modifiée)](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/LICENSE) ; Code source visible mais non open source OSI. Restreint l'hébergement multi-locataire, la redistribution commerciale et la suppression des mentions de marque/copyright ; ces usages supposent une licence commerciale — ce n'est pas un Apache-2.0 standard
 - Vérification fonctionnelle : 2026-11-13 ; [Source1](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L51) · [Source2](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L164) · [Source3](https://github.com/hypit-ai/hypit/blob/6bacce093695ccc2bde5aa5d7de230e9682ffa79/README.md#L338).
 
@@ -319,7 +319,7 @@ Collez un lien pour découper localement de longues vidéos YouTube/Twitch/Kick 
 
 - Catégorie : Vidéos courtes de savoir, extraits et vulgarisation ; Candidat principal.
 - Périmètre d'application : Le montage repose sur yt-dlp, Streamlink, faster-whisper, FFmpeg et éventuellement un modèle Ollama local ; sans sous-titres YouTube, la source exige une reconnaissance locale ou une importation de sous-titres, avec perte de qualité ; la vitesse annoncée et les 187 contrôles du README sont des auto-tests de l'auteur, pas un benchmark indépendant ; le téléchargement et la redistribution sont encadrés par les conditions des plateformes et les droits des médias.
-- État de maintenance : Commits sur les 90 derniers jours ; 51 commits sur 30 jours, 91 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 37 commits sur 30 jours, 91 commits sur 90 jours.
 - Licence : [MIT](https://github.com/iamajmeena/neonclipping/blob/052500437bc8d44ed5c8311e8ce686373e098086/LICENSE) ; Licence ouverte vérifiée. LICENSE racine du dépôt sous MIT ; les dépendances du fichier requirements comme yt-dlp, faster-whisper, Streamlink, av et static-ffmpeg, ainsi que les poids téléchargés via Ollama et les polices système relèvent d'autres licences
 - Vérification fonctionnelle : 2026-11-23 ; [Source1](https://github.com/iamajmeena/neonclipping/blob/052500437bc8d44ed5c8311e8ce686373e098086/README.md#L5) · [Source2](https://github.com/iamajmeena/neonclipping/blob/052500437bc8d44ed5c8311e8ce686373e098086/README.md#L45) · [Source3](https://github.com/iamajmeena/neonclipping/blob/052500437bc8d44ed5c8311e8ce686373e098086/README.md#L114).
 
@@ -329,7 +329,7 @@ Convertit podcasts, interviews, tutoriels et VOD en Shorts/Reels/TikTok verticau
 
 - Catégorie : Vidéos courtes de savoir, extraits et vulgarisation ; Candidat principal.
 - Périmètre d'application : La détection des moments forts, le recadrage et la publication dépendent de modèles locaux et de la configuration des plateformes.
-- État de maintenance : Commits sur les 90 derniers jours ; 148 commits sur 30 jours, 448 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 137 commits sur 30 jours, 448 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/kleZ799/clipmint/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/kleZ799/clipmint/blob/f2f7ed16871a390d0fd5274fb28b157f22ac57e3/README.md#L7).
 
@@ -339,7 +339,7 @@ Skill de coding agent organisant les ressources publiques d'un créateur en cour
 
 - Catégorie : Vidéos courtes de savoir, extraits et vulgarisation ; Candidat principal.
 - Périmètre d'application : La qualité du montage complet sous Codex n'est pas encore validée ; l'usage des ressources publiques et les droits à l'image incombent à l'utilisateur.
-- État de maintenance : Commits sur les 90 derniers jours ; 42 commits sur 30 jours, 214 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 36 commits sur 30 jours, 214 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/ChrisHKAI/ChrisHKAI-Video/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/ChrisHKAI/ChrisHKAI-Video/blob/15b66ee613e621f82ba781d27547a67e76c55f50/README.md#L7).
 
@@ -419,7 +419,7 @@ CLI et MCP offrant aux coding agents montage FFmpeg local, sous-titres, export d
 
 - Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
 - Périmètre d'application : Nécessite FFmpeg et Python sur la machine ; le skill, le build FFmpeg et les médias suivent leurs propres licences, et les résultats effectifs n'ont pas été testés.
-- État de maintenance : Commits sur les 90 derniers jours ; 373 commits sur 30 jours, 886 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 275 commits sur 30 jours, 880 commits sur 90 jours.
 - Licence : [MIT](https://github.com/kajisho5/ffmpeg-skill/blob/45df6b9ab0740cecc15d0169165e8cfbcefdfb0b/LICENSE) ; Licence ouverte vérifiée. LICENSE racine du dépôt de skill sous MIT ; les licences de FFmpeg et des encodeurs sont à vérifier selon le build précis.
 - Vérification fonctionnelle : 2026-11-21 ; [Source1](https://github.com/kajisho5/ffmpeg-skill/blob/45df6b9ab0740cecc15d0169165e8cfbcefdfb0b/README.md#L67).
 
@@ -429,7 +429,7 @@ Skills, templates, commandes et outils pour Claude Code : script, doublage, musi
 
 - Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
 - Périmètre d'application : Nécessite Node 22+ et Claude Code ; les modèles IA sont déployés sur vos propres comptes cloud GPU Modal/RunPod à votre coût ; le coût de 0,33 $ et la vidéo d'exemple du README sont des auto-tests de l'auteur ; les add-ons communautaires, les skills de design tiers et les services de publication managés ont leurs propres licences et conditions ; les contenus générés, les voix clonées et les médias restent à vérifier.
-- État de maintenance : Commits sur les 90 derniers jours ; 558 commits sur 30 jours, 1016 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 573 commits sur 30 jours, 1031 commits sur 90 jours.
 - Licence : [MIT](https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/LICENSE) ; Licence ouverte vérifiée. LICENSE racine du dépôt sous MIT (copyright Digital Samba) ; les poids des modèles appelés (Qwen3-TTS, FLUX.2, Ideogram 4, ACE-Step, LTX-Video, etc.), les services externes comme ElevenLabs, le moteur de rendu Remotion et les add-ons communautaires (par exemple arkiv sous PolyForm Perimeter) ont des licences indépendantes
 - Vérification fonctionnelle : 2026-11-24 ; [Source1](https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L9) · [Source2](https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L12) · [Source3](https://github.com/digitalsamba/agent-video-toolkit/blob/b3437fcd462c23b3c46cfd28f8cb61b71039269b/README.md#L66).
 
@@ -439,7 +439,7 @@ Fournit aux agents des recettes de plans, des storyboards, des animations Remoti
 
 - Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
 - Périmètre d'application : La bibliothèque de plans est une méthode créative et un actif de code ; elle ne remplace pas un éditeur timeline généraliste.
-- État de maintenance : Commits sur les 90 derniers jours ; 49 commits sur 30 jours, 88 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 47 commits sur 30 jours, 88 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/Vincentwei1021/video-shotcraft/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/Vincentwei1021/video-shotcraft/blob/6700db2ba80572ebc777b99d72049679fed9840c/README.md#L26).
 
@@ -449,7 +449,7 @@ Plugin Claude Code, skill d'agent et serveur MCP pour produire des vidéos Remot
 
 - Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
 - Périmètre d'application : Exige Remotion et la CLI shadcn qui installe les composants ; `scene-reviewer` ne vérifie que les images fixes (texte rogné, images vides, contraste faible), la qualité finale et le temps de rendu n'ont pas été mesurés ; composants, polices et MCP hébergé ont leurs propres conditions, et Remotion se licence à part.
-- État de maintenance : Commits sur les 90 derniers jours ; 82 commits sur 30 jours, 219 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 79 commits sur 30 jours, 219 commits sur 90 jours.
 - Licence : [MIT](https://github.com/Remocn/remocn/blob/ac1e4081edcc70757db4dc4af32b079cb9ae5490/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT ; le README indique les composants sous MIT, tandis que le moteur Remotion, les polices et le service MCP hébergé restent soumis à leurs propres conditions.
 - Vérification fonctionnelle : 2026-11-26 ; [Source1](https://github.com/Remocn/remocn/blob/ac1e4081edcc70757db4dc4af32b079cb9ae5490/README.md#L9) · [Source2](https://github.com/Remocn/remocn/blob/ac1e4081edcc70757db4dc4af32b079cb9ae5490/README.md#L37) · [Source3](https://github.com/Remocn/remocn/blob/ac1e4081edcc70757db4dc4af32b079cb9ae5490/README.md#L73).
 
@@ -459,7 +459,7 @@ MCP/Python/CLI de montage vidéo local avec garde-fous, pré-vols, reçus et por
 
 - Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
 - Périmètre d'application : Encapsule FFmpeg ainsi que Whisper/HyperFrames en option ; des outils typés ne garantissent pas le sens du montage.
-- État de maintenance : Commits sur les 90 derniers jours ; 257 commits sur 30 jours, 562 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 256 commits sur 30 jours, 562 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/KyaniteLabs/kinocut/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/KyaniteLabs/kinocut/blob/4ad02dba114cf12163663e7cd39da92d4f735212/README.md#L13).
 
@@ -469,7 +469,7 @@ MCP/Python/CLI de montage vidéo local avec garde-fous, pré-vols, reçus et por
 
 - Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
 - Périmètre d'application : Exige Blender 5.2 LTS ou ultérieur (l'auteur l'a vérifié sous 5.3) ; Blender MCP est facultatif et permet de piloter directement une instance Blender déjà ouverte, sinon le workflow par scripts est utilisé ; les skills fournissent des workflows et des paramètres, pas un moteur de rendu, et la qualité finale dépend de la scène, du matériel et de la validation de l'opérateur.
-- État de maintenance : Commits sur les 90 derniers jours ; 35 commits sur 30 jours, 50 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 34 commits sur 30 jours, 50 commits sur 90 jours.
 - Licence : [MIT](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine du dépôt est MIT ; Blender lui-même est sous GPL, tandis que les extensions, matériaux et ressources de modèles tiers doivent être vérifiés selon leurs propres licences.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L3) · [Source2](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L14) · [Source3](https://github.com/EL4CTEO/blender-skills/blob/e21818b3bc3a27aba73f516722ddc95d82f18854/README.md#L16).
 
@@ -479,7 +479,7 @@ Skills officiels permettant aux coding agents de créer, prévisualiser et rendr
 
 - Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
 - Périmètre d'application : Nécessite Remotion et un hôte prenant en charge les Agent Skills ; aucune licence trouvée à la racine de ce dépôt ; Remotion lui-même a ses propres conditions.
-- État de maintenance : Commits sur les 90 derniers jours ; 5 commits sur 30 jours, 24 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 6 commits sur 30 jours, 25 commits sur 90 jours.
 - Licence : [Licence à vérifier](https://github.com/remotion-dev/skills/tree/6f55706d1069e512430582ad86e4e57dc07afe1b) ; Licence à vérifier. Aucun LICENSE trouvé à la racine ni dans l'arborescence du dépôt ; les licences du produit Remotion et de chaque paquet sont à vérifier séparément.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/remotion-dev/skills/blob/6f55706d1069e512430582ad86e4e57dc07afe1b/README.md#L5).
 
@@ -493,6 +493,16 @@ Pack de skills OpenClaw pour BD animées et dramas courts IA : script, verrouill
 - Licence : [MIT](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/LICENSE) ; Licence ouverte vérifiée. Racine du dépôt et short-drama-director tous deux sous MIT ; l'auteur marque le projet en bêta et agrège du contenu open source sans NOTICE tiers item par item — la redistribution des textes de la base de règles et des exemples reste à vérifier
 - Vérification fonctionnelle : 2026-11-23 ; [Source1](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/README.md#L60) · [Source2](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/README.md#L72) · [Source3](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/a01e647ac10134918a5de1b18bfe9317e5541a44/README.md#L137).
 
+## [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills)
+
+Cinq workflows de motion livrés en SKILL.md (dont remotion-video-agent et web-motion-auditor) et un index choisi d'outils GSAP, Motion, Remotion, Rive, Lottie et 3D.
+
+- Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
+- Périmètre d'application : Les entrées de l'index pointent vers des dépôts tiers dont il faut vérifier séparément la licence et la disponibilité ; les skills n'apportent que méthode, listes de contrôle et aiguillage, donc la qualité du mouvement et de la vidéo dépend de l'agent hôte et des bibliothèques choisies ; le README conseille de scanner d'abord les packs tiers avec SkillSpector.
+- État de maintenance : Commits sur les 90 derniers jours ; 25 commits sur 30 jours, 39 commits sur 90 jours.
+- Licence : [CC0-1.0](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est CC0 1.0 Universal ; les projets, polices et médias tiers visés par l'index et les skills restent sous leurs propres licences.
+- Vérification fonctionnelle : 2026-11-26 ; [Source1](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/README.md#L15) · [Source2](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/README.md#L51) · [Source3](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/README.md#L57).
+
 ## [Wallstreet Explainer](https://github.com/HeyChengC/wallstreet-explainer)
 
 Skill de coding agent pour capsules financières/tech en style Wall Street : langage visuel de style, templates de composants graphiques, scripts de recherche d'extraits, de captures d'écran, de doublage, de détourage, de rendu et de mixage.
@@ -502,16 +512,6 @@ Skill de coding agent pour capsules financières/tech en style Wall Street : lan
 - État de maintenance : Commits sur les 90 derniers jours ; 5 commits sur 30 jours, 21 commits sur 90 jours.
 - Licence : [MIT (code et documentation) + médias tiers des échantillons exclus](https://github.com/HeyChengC/wallstreet-explainer/blob/b79bc0573455cb5fe335e78f653012e658fa9758/LICENSE) ; Licence composite/conditionnelle. LICENSE = texte MIT avec clauses additionnelles excluant explicitement les images de vidéos, captures de presse, logos et photos de examples/ ; GitHub l'identifie donc comme NOASSERTION. Les polices se téléchargent séparément et suivent leurs propres licences
 - Vérification fonctionnelle : 2026-11-23 ; [Source1](https://github.com/HeyChengC/wallstreet-explainer/blob/b79bc0573455cb5fe335e78f653012e658fa9758/README.md#L3) · [Source2](https://github.com/HeyChengC/wallstreet-explainer/blob/b79bc0573455cb5fe335e78f653012e658fa9758/README.md#L37) · [Source3](https://github.com/HeyChengC/wallstreet-explainer/blob/b79bc0573455cb5fe335e78f653012e658fa9758/README.md#L92).
-
-## [Awesome Motion Design Agent Skills](https://github.com/frankxai/awesome-motion-design-agent-skills)
-
-Cinq workflows de motion livrés en SKILL.md (dont remotion-video-agent et web-motion-auditor) et un index choisi d'outils GSAP, Motion, Remotion, Rive, Lottie et 3D.
-
-- Catégorie : Agent Skills, MCP et outils de montage ; Candidat principal.
-- Périmètre d'application : Les entrées de l'index pointent vers des dépôts tiers dont il faut vérifier séparément la licence et la disponibilité ; les skills n'apportent que méthode, listes de contrôle et aiguillage, donc la qualité du mouvement et de la vidéo dépend de l'agent hôte et des bibliothèques choisies ; le README conseille de scanner d'abord les packs tiers avec SkillSpector.
-- État de maintenance : Commits sur les 90 derniers jours ; 21 commits sur 30 jours, 35 commits sur 90 jours.
-- Licence : [CC0-1.0](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est CC0 1.0 Universal ; les projets, polices et médias tiers visés par l'index et les skills restent sous leurs propres licences.
-- Vérification fonctionnelle : 2026-11-26 ; [Source1](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/README.md#L15) · [Source2](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/README.md#L51) · [Source3](https://github.com/frankxai/awesome-motion-design-agent-skills/blob/e7dc6e2e728c918ffcea5edb2d7c94e2a6f7785d/README.md#L57).
 
 ## [Video Agent Skills](https://github.com/Melvynx/video-agent-skills)
 
@@ -629,7 +629,7 @@ Encapsulation MCP, bibliothèque Python et CLI de FFmpeg, HyperFrames et flux r�
 
 - Catégorie : Code-to-video et motion design ; Candidat principal.
 - Périmètre d'application : Le projet et le service de génération managé HeyGen relèvent de niveaux différents ; les templates précis et les médias externes sont à licencier à part.
-- État de maintenance : Commits sur les 90 derniers jours ; 1775 commits sur 30 jours, 4865 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 1738 commits sur 30 jours, 4887 commits sur 90 jours.
 - Licence : [Apache-2.0](https://api.github.com/repos/heygen-com/hyperframes/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/heygen-com/hyperframes/blob/234fb1aeef13f8d86b4f7f4cb1af624db3a81ec2/README.md#L5).
 
@@ -639,7 +639,7 @@ Framework de base pour créer et rendre des vidéos par code en React/TypeScript
 
 - Catégorie : Code-to-video et motion design ; Licence restreinte.
 - Périmètre d'application : Infrastructure de code-video généraliste, sans planification agentique ni modèles de génération embarqués.
-- État de maintenance : Commits sur les 90 derniers jours ; 2358 commits sur 30 jours, 7757 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 2836 commits sur 30 jours, 8111 commits sur 90 jours.
 - Licence : [Remotion License](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/LICENSE.md) ; Code source visible mais non open source OSI. Gratuit pour particuliers, organisations à but non lucratif et petites structures ; les organisations commerciales au-delà des seuils supposent une licence d'entreprise — ce n'est pas de l'open source OSI courant
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/remotion-dev/remotion/blob/51fd2b4a06a2b2ff0d4eb058dfe4db2b7275bac3/README.md#L2).
 
@@ -649,7 +649,7 @@ Un skill qui fait du coding agent le réalisateur de courts métrages, avec un k
 
 - Catégorie : Code-to-video et motion design ; Candidat principal.
 - Périmètre d'application : Exige Node 22+ et ffmpeg 6+ (dont ffprobe), sans Python ni outils audio supplémentaires ; les icônes viennent de Simple Icons et les effets sonores et musiques de bibliothèques comme Mixkit, chacune avec des conditions et obligations d'attribution à vérifier ; il s'agit d'une ligne de produits distincte du taste-skill du même auteur, ne pas confondre leurs noms d'installation.
-- État de maintenance : Commits sur les 90 derniers jours ; 131 commits sur 30 jours, 1209 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 121 commits sur 30 jours, 1209 commits sur 90 jours.
 - Licence : [MIT](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine du dépôt est MIT ; le moteur de rendu Remotion a sa propre licence (les grandes équipes commerciales ont besoin d'une licence d'entreprise), et Simple Icons ainsi que les effets sonores et musiques Mixkit restent soumis à leurs propres conditions et obligations d'attribution.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L8) · [Source2](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L30) · [Source3](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L95) · [Source4](https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/README.md#L130).
 
@@ -659,7 +659,7 @@ Moteur et atelier agent desktop pour écrire vidéos, animations, 3D et jeux en 
 
 - Catégorie : Code-to-video et motion design ; Candidat principal.
 - Périmètre d'application : Le moteur, le CLI et l'application desktop sont utilisables gratuitement ; le stockage cloud, la recherche multi-machines et la publication relèvent des offres Pro/Team ; la FSL-1.1-ALv2 interdit les produits concurrents, chaque version passant sous Apache-2.0 deux ans après sa publication ; les sources d'exemple, les modèles, les runtime binaires, les composants tiers et les médias des comptes suivent des licences distinctes.
-- État de maintenance : Commits sur les 90 derniers jours ; 984 commits sur 30 jours, 2245 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 937 commits sur 30 jours, 2249 commits sur 90 jours.
 - Licence : [FSL-1.1-ALv2](https://github.com/shinyobjectz/raea/blob/0c9fc255f2287f0530fc773b895cb5d1877a6f54/LICENSE) ; Code source visible mais non open source OSI. LICENSE racine du dépôt sous Functional Source License 1.1 (ALv2 Future License) : interdit d'utiliser le logiciel pour un produit ou service commercial concurrent de raea ou de ses produits existants ; chaque version passe sous Apache-2.0 deux ans après sa publication ; NOTICE et LICENSES listent en plus les licences tierces des ports HyperFrames, de Bevy, FFmpeg, QuickJS, etc.
 - Vérification fonctionnelle : 2026-11-22 ; [Source1](https://github.com/shinyobjectz/raea/blob/0c9fc255f2287f0530fc773b895cb5d1877a6f54/README.md#L13) · [Source2](https://github.com/shinyobjectz/raea/blob/0c9fc255f2287f0530fc773b895cb5d1877a6f54/README.md#L42) · [Source3](https://github.com/shinyobjectz/raea/blob/0c9fc255f2287f0530fc773b895cb5d1877a6f54/README.md#L111).
 
@@ -669,7 +669,7 @@ Moteur vidéo d'animation mathématique et de vulgarisation programmée en Pytho
 
 - Catégorie : Code-to-video et motion design ; Candidat principal.
 - Périmètre d'application : Adapté à la vulgarisation par code ; ce n'est pas un agent IA génératif ; dépendances de rendu et polices à vérifier à part.
-- État de maintenance : Commits sur les 90 derniers jours ; 11 commits sur 30 jours, 68 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 17 commits sur 30 jours, 72 commits sur 90 jours.
 - Licence : [MIT](https://github.com/ManimCommunity/manim/blob/ab7f9527fa2b37893aacc367e21b723845f44ef0/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du projet vérifié ; composants tiers, médias et services managés à part.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/ManimCommunity/manim/blob/ab7f9527fa2b37893aacc367e21b723845f44ef0/README.md#L20).
 
@@ -689,7 +689,7 @@ Dessine des illustrations et animations à la main avec du code dans 32 styles d
 
 - Catégorie : Code-to-video et motion design ; Candidat principal.
 - Périmètre d'application : Le pack sonore doit être téléchargé séparément (environ 373 MB, vérifié par hash, avec demande de consentement préalable de l'agent) ; la musique est composée en code et un script vérifie la tonalité, le loudness et le masquage ; la vidéo publiée de 77 secondes est un exemple créé par l'auteur, pas une garantie pour n'importe quelle entrée ; les utilisateurs doivent obtenir les droits sur leurs propres images de référence.
-- État de maintenance : Commits sur les 90 derniers jours ; 1 commits sur 30 jours, 317 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 1 commits sur 30 jours, 311 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine du dépôt est Apache-2.0 ; le pack sonore téléchargé séparément et les images fournies par les utilisateurs doivent être vérifiés selon leurs propres licences.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L11) · [Source2](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L14) · [Source3](https://github.com/alexgreensh/anidoodle/blob/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/README.md#L104).
 
@@ -709,7 +709,7 @@ Quinze styles de motion design, chacun présenté comme une réalisation finale 
 
 - Catégorie : Code-to-video et motion design ; Candidat principal.
 - Périmètre d'application : Les réalisations ne sont pas des vidéos générées directement par un modèle : chacune est une page web qui dessine les images via window.renderAt(t), puis un navigateur sans interface les capture pour les assembler ; styles et prompts sont des expériences ponctuelles de l'auteur et ne produiront pas forcément le même résultat avec un autre agent hôte ou environnement de rendu ; le dépôt comporte un lien pour donner un pourboire.
-- État de maintenance : Commits sur les 90 derniers jours ; 24 commits sur 30 jours, 51 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 22 commits sur 30 jours, 51 commits sur 90 jours.
 - Licence : [MIT](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine du dépôt est MIT ; les polices, effets sonores et éléments tiers des vidéos d'exemple doivent être vérifiés selon leurs propres conditions.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L5) · [Source2](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L32) · [Source3](https://github.com/Vincentwei1021/mg-styles-15/blob/96dbd78980df351f416f2940513c3cb32dfff504/README.md#L38).
 
@@ -753,25 +753,25 @@ Crée des animations, des explications et du motion design en TypeScript via des
 - Licence : [MIT](https://api.github.com/repos/motion-canvas/motion-canvas/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/README.md#L6).
 
-## [three.js](https://github.com/mrdoob/three.js)
-
-Bibliothèque JavaScript de scènes et de rendu 3D, pour alimenter des animations par code en contenu 3D.
-
-- Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
-- Périmètre d'application : Bibliothèque de rendu généraliste ; ne sort pas de vidéo automatiquement ; les médias et les environnements WebGL/WebGPU sont à gérer soi-même.
-- État de maintenance : Commits sur les 90 derniers jours ; 320 commits sur 30 jours, 979 commits sur 90 jours.
-- Licence : [MIT](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du projet vérifié ; composants tiers, médias et services managés à part.
-- Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/README.md#L11).
-
 ## [Godot](https://github.com/godotengine/godot)
 
 Moteur de jeu open source pour construire des scènes 2D et 3D, des interactions et des animations.
 
 - Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
 - Périmètre d'application : Un moteur de jeu n'est pas un système de génération vidéo automatique ; l'enregistrement ou l'export d'un montage supposent un flux dédié.
-- État de maintenance : Commits sur les 90 derniers jours ; 618 commits sur 30 jours, 1998 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 718 commits sur 30 jours, 2063 commits sur 90 jours.
 - Licence : [MIT](https://github.com/godotengine/godot/blob/73ca6be2cebd5192d8b279979d04f29ea45c266e/LICENSE.txt) ; Licence ouverte vérifiée. Fichier de licence du projet vérifié ; composants tiers, médias et services managés à part.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/godotengine/godot/blob/73ca6be2cebd5192d8b279979d04f29ea45c266e/README.md#L11).
+
+## [three.js](https://github.com/mrdoob/three.js)
+
+Bibliothèque JavaScript de scènes et de rendu 3D, pour alimenter des animations par code en contenu 3D.
+
+- Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
+- Périmètre d'application : Bibliothèque de rendu généraliste ; ne sort pas de vidéo automatiquement ; les médias et les environnements WebGL/WebGPU sont à gérer soi-même.
+- État de maintenance : Commits sur les 90 derniers jours ; 322 commits sur 30 jours, 984 commits sur 90 jours.
+- Licence : [MIT](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du projet vérifié ; composants tiers, médias et services managés à part.
+- Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/mrdoob/three.js/blob/8b92052852735b67cfa8393f78e707b3f07a0eec/README.md#L11).
 
 ## [Blender](https://github.com/blender/blender)
 
@@ -779,19 +779,9 @@ Suite de création 3D couvrant modélisation, rigging, animation, rendu, composi
 
 - Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
 - Périmètre d'application : Le dépôt GitHub est un miroir officiel ; les add-ons tiers, les modèles et les médias suivent leurs propres licences.
-- État de maintenance : Commits sur les 90 derniers jours ; 1135 commits sur 30 jours, 3588 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 1157 commits sur 30 jours, 3603 commits sur 90 jours.
 - Licence : [GPL-2.0-or-later](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/COPYING) ; Licence ouverte vérifiée. COPYING renvoie au texte de licence GPL ; les assets et composants tiers sont à part.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/blender/blender/blob/611d97903ad34434934f4cb1e586155c03eddd66/.github/README.md#L14).
-
-## [Motion](https://github.com/motiondivision/motion)
-
-Bibliothèque d'animation d'interfaces et de mises en page pour JavaScript, React et Vue.
-
-- Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
-- Périmètre d'application : Composant de motion design généraliste ; se combine avec un moteur de rendu vidéo, ne fournit pas d'agent vidéo en soi.
-- État de maintenance : Commits sur les 90 derniers jours ; 219 commits sur 30 jours, 1483 commits sur 90 jours.
-- Licence : [MIT](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/LICENSE.md) ; Licence ouverte vérifiée. Fichier de licence du projet vérifié ; composants tiers, médias et services managés à part.
-- Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/README.md#L3).
 
 ## [Babylon.js](https://github.com/BabylonJS/Babylon.js)
 
@@ -799,9 +789,19 @@ Moteur JavaScript de scènes 3D, de jeux et de rendu, base possible pour le moti
 
 - Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
 - Périmètre d'application : Moteur de rendu 3D temps réel par défaut ; l'encodage vidéo suppose des outils raccordés ; le README précise que le CDN de démo n'est pas destiné à la production.
-- État de maintenance : Commits sur les 90 derniers jours ; 203 commits sur 30 jours, 458 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 215 commits sur 30 jours, 468 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/BabylonJS/Babylon.js/blob/6226e393cef4295d8509b8a83e82572b2af4c9c9/license.md) ; Licence ouverte vérifiée. Fichier de licence du projet vérifié ; composants tiers, médias et services managés à part.
 - Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/BabylonJS/Babylon.js/blob/6226e393cef4295d8509b8a83e82572b2af4c9c9/readme.md#L1).
+
+## [Motion](https://github.com/motiondivision/motion)
+
+Bibliothèque d'animation d'interfaces et de mises en page pour JavaScript, React et Vue.
+
+- Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
+- Périmètre d'application : Composant de motion design généraliste ; se combine avec un moteur de rendu vidéo, ne fournit pas d'agent vidéo en soi.
+- État de maintenance : Commits sur les 90 derniers jours ; 213 commits sur 30 jours, 1483 commits sur 90 jours.
+- Licence : [MIT](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/LICENSE.md) ; Licence ouverte vérifiée. Fichier de licence du projet vérifié ; composants tiers, médias et services managés à part.
+- Vérification fonctionnelle : 2026-11-20 ; [Source1](https://github.com/motiondivision/motion/blob/cd009de7a4314e065d4d9df683057124792d5b34/README.md#L3).
 
 ## [Konva](https://github.com/konvajs/konva)
 
@@ -849,7 +849,7 @@ Reconnaissance vocale automatique avec horodatage au niveau du mot et diarisatio
 
 - Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
 - Périmètre d'application : large-v2 exige <8 GB de VRAM avec beam_size=5, et l'accélération GPU requiert CUDA 12.8 ; la diarisation des locuteurs exige un jeton de lecture Hugging Face et l'acceptation des conditions du modèle pyannote ; les modèles d'alignement sont choisis selon la langue, et les valeurs par défaut ne couvrent que en/fr/de/es/it, les autres langues nécessitent un choix manuel ; 70× temps réel est une mesure d'auto-test de l'auteur ; les résultats de reconnaissance doivent être corrigés par une personne avant de servir de sous-titres.
-- État de maintenance : Commits sur les 90 derniers jours ; 1 commits sur 30 jours, 11 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 11 commits sur 90 jours.
 - Licence : [BSD-2-Clause](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine du dépôt est BSD-2-Clause ; Whisper, faster-whisper, wav2vec2 et les poids des modèles pyannote ont leurs propres licences et conditions, et la diarisation exige d'accepter les conditions du modèle sur Hugging Face.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L36) · [Source2](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L39) · [Source3](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L125) · [Source4](https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md#L165).
 
@@ -869,7 +869,7 @@ Enveloppe postprocessing sous forme de composants react-three-fiber et permet d'
 
 - Catégorie : Animation, 3D et briques de base du codage ; Infrastructure adjacente.
 - Périmètre d'application : Le README précise que la bibliothèque n'est pas encore adaptée à l'orchestration d'effets complexes et ne traite que les chaînes d'effets simples ; les versions doivent correspondre à celles de @react-three/fiber et postprocessing ; c'est une bibliothèque de rendu, pas un outil de montage ou de compositing.
-- État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 45 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 42 commits sur 90 jours.
 - Licence : [MIT](https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine du dépôt est MIT ; postprocessing, three.js et react-three-fiber ont leurs propres licences.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L9) · [Source2](https://github.com/pmndrs/react-postprocessing/blob/e07ef9a890c8a202a3b20eac0249032cff4e7805/README.md#L12).
 
@@ -959,7 +959,7 @@ Gère dans ComfyUI, scène par scène, la planification, les prompts, la génér
 
 - Catégorie : ComfyUI et génération vidéo open source ; Licence restreinte.
 - Périmètre d'application : Certains nœuds personnalisés ont été extraits en paquets séparés ; les modèles, la VRAM et la compatibilité d'installation sont à valider workflow par workflow.
-- État de maintenance : Commits sur les 90 derniers jours ; 13 commits sur 30 jours, 582 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 11 commits sur 30 jours, 551 commits sur 90 jours.
 - Licence : [VRGameDevGirl Community and Commercial License](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl/blob/b419bb5c2468432704e0339035844620f1b3ec18/LICENSE) ; Code source visible mais non open source OSI. Les contenus générés sont commercialisables ; la vente, l'hébergement ou l'intégration commerciale du logiciel lui-même supposent une licence commerciale écrite
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/vrgamegirl19/comfyui-vrgamedevgirl/blob/b419bb5c2468432704e0339035844620f1b3ec18/README.md#L1).
 
@@ -1099,7 +1099,7 @@ Chaîne à outils bas niveau de transcodage vidéo, filtres, muxing, composition
 
 - Catégorie : Téléchargement, capture, transcodage et médias CLI ; Infrastructure adjacente.
 - Périmètre d'application : La licence peut être LGPL ou GPL selon les options de build ; beaucoup de projets de niveau supérieur ne sont que des encapsulations.
-- État de maintenance : Commits sur les 90 derniers jours ; 1280 commits sur 30 jours, 3688 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 1340 commits sur 30 jours, 3780 commits sur 90 jours.
 - Licence : [LGPL-2.1+ ; GPL-2.0+ une fois les composants GPL activés](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/LICENSE.md) ; Licence composite/conditionnelle. La licence finale dépend des options de compilation et des composants liés
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/FFmpeg/FFmpeg/blob/23c454005319dee4a5bcae5c370f75fdeb325230/README.md#L1).
 
@@ -1109,7 +1109,7 @@ Téléchargeur audio-vidéo en ligne de commande riche en fonctions couvrant un 
 
 - Catégorie : Téléchargement, capture, transcodage et médias CLI ; Candidat principal.
 - Périmètre d'application : C'est le CLI de résolution bas niveau de produits comme Downvid/VidBee ; il ne fournit pas d'atelier de montage complet.
-- État de maintenance : Commits sur les 90 derniers jours ; 105 commits sur 30 jours, 161 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 105 commits sur 30 jours, 162 commits sur 90 jours.
 - Licence : [Unlicense](https://api.github.com/repos/yt-dlp/yt-dlp/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/yt-dlp/yt-dlp/blob/412e7f0a4b0588fe884a02b344ac66a06538475b/README.md#L16).
 
@@ -1119,7 +1119,7 @@ GUI/WebUI multiplateforme de téléchargement vidéo bâti sur yt-dlp et FFmpeg.
 
 - Catégorie : Téléchargement, capture, transcodage et médias CLI ; Candidat principal.
 - Périmètre d'application : Surtout une couche produit ; la résolution des sites vient de yt-dlp, et l'usage suppose le respect des conditions des plateformes et des droits des contenus.
-- État de maintenance : Commits sur les 90 derniers jours ; 92 commits sur 30 jours, 415 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 96 commits sur 30 jours, 419 commits sur 90 jours.
 - Licence : [MIT](https://api.github.com/repos/Downvid/downvid/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/Downvid/downvid/blob/770bd3e3bf6157f1a2dd0ccb67ea6ce2a4b31807/README.md#L7).
 
@@ -1129,7 +1129,7 @@ CLI qui résout les flux en direct en ligne et les enchaîne vers un lecteur loc
 
 - Catégorie : Téléchargement, capture, transcodage et médias CLI ; Candidat principal.
 - Périmètre d'application : Orienté lecture/enregistrement de flux ; pas équivalent à un téléchargement VOD généraliste ni à un éditeur.
-- État de maintenance : Commits sur les 90 derniers jours ; 17 commits sur 30 jours, 107 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 17 commits sur 30 jours, 106 commits sur 90 jours.
 - Licence : [BSD-2-Clause](https://api.github.com/repos/streamlink/streamlink/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/streamlink/streamlink/blob/993f9f1b63bd7a87292e05eda98d461ddc1f62c9/README.md#L13).
 
@@ -1139,7 +1139,7 @@ Un monorepo de moteur de recherche de médias sous licences ouvertes, avec colle
 
 - Catégorie : Téléchargement, capture, transcodage et médias CLI ; Infrastructure adjacente.
 - Périmètre d'application : Le post renvoyait à l'endpoint de l'API (api.openverse.org/v1/), pas au dépôt ; ce projet est un moteur de recherche et une API, pas une CLI de téléchargement ; vérifier la licence et l'attribution de chaque ressource, car les métadonnées agrégées peuvent être erronées ; l'auto-hébergement nécessite le catalogue, l'API et l'interface, tandis que l'API publique impose des limites de débit et des conditions d'inscription.
-- État de maintenance : Commits sur les 90 derniers jours ; 73 commits sur 30 jours, 261 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 71 commits sur 30 jours, 261 commits sur 90 jours.
 - Licence : [MIT](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine du dépôt est MIT et couvre le code du moteur de recherche ; les images, l'audio et autres médias obtenus ont leurs propres conditions CC ou de domaine public, à vérifier élément par élément pour la licence et l'attribution.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L16) · [Source2](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L24) · [Source3](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L28) · [Source4](https://github.com/WordPress/openverse/blob/4088559a0a0f0b1e98c22133dcda785922f9e609/README.md#L63).
 
@@ -1189,7 +1189,7 @@ Classe les outils open source par workflow de créateur : montage, sous-titres, 
 
 - Catégorie : Benchmarks, recherche et index externes ; Infrastructure adjacente.
 - Périmètre d'application : Les instantanés externes d'étoiles évoluent ; les données finales reviennent au dépôt officiel.
-- État de maintenance : Commits sur les 90 derniers jours ; 7 commits sur 30 jours, 20 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 8 commits sur 30 jours, 21 commits sur 90 jours.
 - Licence : [CC0-1.0](https://api.github.com/repos/sasateguh/awesome-ai-video-for-creators/license) ; Licence ouverte vérifiée. Identifiée via GitHub licenseInfo ; les poids de modèles, médias, polices, dépendances tierces et services managés relèvent de leurs propres licences
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/sasateguh/awesome-ai-video-for-creators/blob/3b88db72b425a89b751b6ea279532e3ae0a3d6f9/README.md#L1).
 
@@ -1269,6 +1269,6 @@ Organise et exécute des évaluations multidimensionnelles des modèles de gén�
 
 - Catégorie : Versions historiques et restreintes ; Référence historique.
 - Périmètre d'application : Après v0.7.6, les binaires sont propriétaires et le code source correspondant n'est pas public ; seul last-gpl-source compte comme version open source historique.
-- État de maintenance : Archivé / historique ; 14 commits sur 30 jours, 21 commits sur 90 jours.
+- État de maintenance : Archivé / historique ; 15 commits sur 30 jours, 21 commits sur 90 jours.
 - Licence : [GPL-3.0 (sources jusqu'à v0.7.6) / binaires propriétaires ensuite](https://github.com/palmier-io/palmier-pro/blob/dfc810b561f1692947eb81bbb689e078923ebb59/README.md#L112) ; Licence composite/conditionnelle. last-gpl-source et les sources antérieures à v0.7.6 sont sous GPLv3 ; les binaires suivants n'ont pas de code source public correspondant
 - Vérification fonctionnelle : 2026-11-12 ; [Source1](https://github.com/palmier-io/palmier-pro/blob/dfc810b561f1692947eb81bbb689e078923ebb59/README.md#L2).
